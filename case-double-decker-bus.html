@@ -77,10 +77,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -93,10 +93,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -248,10 +248,10 @@ function gtag_report_conversion_line(url) {
     
 <section class="series-links" style="max-width:880px;margin:2rem auto;padding:0 1.5rem;text-align:center;">
         <h2 class="section-title" style="font-size:1.15rem;">更多服務案例</h2>
-        <p style="line-height:2.1;"><a href="/case-family-dinner.html">家族聚餐</a>｜<a href="/case-fathers-day-family.html">少董父親節家宴</a>｜<a href="/case-finance-executive.html">金融銀行業高層宴請</a>｜<a href="/case-financial-hq-vip-western-banquet-16-guests.html">花旗商業銀行總部・16 位 VIP 貴賓西式餐宴</a>｜<a href="/case-lunar-newyear.html">年節圍爐私廚</a>｜<a href="/case-luxury-birthday.html">豪宅生日宴</a></p>
+        <p style="line-height:2.1;"><a href="/case-family-dinner.html">家族聚餐</a>｜<a href="/case-fathers-day-family.html">少董父親節家宴</a>｜<a href="/case-finance-executive.html">金融銀行業高層宴請</a>｜<a href="/case-financial-hq-vip-western-banquet-16-guests.html">金融企業總部・16 位 VIP 貴賓西式餐宴</a>｜<a href="/case-lunar-newyear.html">年節圍爐私廚</a>｜<a href="/case-luxury-birthday.html">豪宅生日宴</a></p>
     </section>
 
-    </main>
+    <section id="p0-case-conversion" class="content-block"><h2>想辦一場同規模餐宴？</h2><p>公開低消 NT$38,000 起、訂金 50%，價格以活動總價計、不換算每人，依照需求規劃報價；24 小時內回覆。先看<a href="/safety-trust.html">安心指南（登記・保險・發票）</a>，再提供日期、地點、人數與預算。</p><p><a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="btn btn-solid">LINE 諮詢預約</a> <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');">電話 0911-247-783</a></p></section><section class="content-block"><h2>隱私與保密安排</h2><p>案例公開資訊已匿名處理，不公開客戶名稱、完整地址與私人行程；餐宴前確認門禁、動線與拍攝範圍，團隊依保密原則執行。</p></section></main>
 <footer>
     <div class="footer-top">
         <div class="footer-brand">
