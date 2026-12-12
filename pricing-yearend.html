@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -207,11 +207,11 @@ function gtag_report_conversion_line(url) {
             <div class="package-card" style="background:#161616;border:1px solid #2a2a2a;border-radius:6px;padding:1.8rem;">
                 <div class="package-title" style="color:#D4AF37;font-size:1.15rem;font-weight:600;">客製化中式辦桌</div>
                 <div class="package-subtitle" style="color:#999;font-size:0.85rem;margin:0.3rem 0 1rem;">10人桌 / 10桌以上優惠價</div>
-                <div class="package-price" style="color:#D4AF37;font-size:1.4rem;font-weight:600;">NT$ 32,000 起</div>
+                <div class="package-price" style="color:#D4AF37;font-size:1.4rem;font-weight:600;">NT$38,000 起</div>
             </div>
             <div class="package-card" style="background:#161616;border:1px solid #2a2a2a;border-radius:6px;padding:1.8rem;">
                 <div class="package-title" style="color:#D4AF37;font-size:1.15rem;font-weight:600;">中西式套餐</div>
-                <div class="package-subtitle" style="color:#999;font-size:0.85rem;margin:0.3rem 0 1rem;">每人 / 提前預約享優惠</div>
+                <div class="package-subtitle" style="color:#999;font-size:0.85rem;margin:0.3rem 0 1rem;">活動總價 / 提前預約卡位</div>
                 <div class="package-price" style="color:#D4AF37;font-size:1.4rem;font-weight:600;">NT$ 3,800 起</div>
             </div>
             <div class="package-card" style="background:#161616;border:1px solid #2a2a2a;border-radius:6px;padding:1.8rem;">
@@ -225,7 +225,7 @@ function gtag_report_conversion_line(url) {
                 <div class="package-price" style="color:#D4AF37;font-size:1.4rem;font-weight:600;">另計報價</div>
             </div>
         </div>
-        <p class="content-text" style="margin-top:1.5rem;">中式辦桌訂購 10 桌以上每桌可享優惠價 NT$ 28,000 起。以上為含出餐服務人力的參考起價，實際報價依菜色規格與現場布置需求調整。旺季（11月至隔年1月）建議提早 1-2 個月預約，確保檔期與理想菜單組合。</p>
+        <p class="content-text" style="margin-top:1.5rem;">中式辦桌依桌數、菜色與食材等級以活動總價報價，公開低消 NT$38,000 起，依照需求規劃報價。以上為含出餐服務人力的參考起價，實際報價依菜色規格與現場布置需求調整。旺季（11月至隔年1月）建議提早 1-2 個月預約，確保檔期與理想菜單組合。</p>
         </div>
     </section>
 
@@ -351,7 +351,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-    <script src="js/main.js?v=20261213b"></script>
+    <script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>

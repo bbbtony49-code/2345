@@ -42,10 +42,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -58,10 +58,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -210,7 +210,7 @@ function gtag_report_conversion_line(url) {
                 <h3>企業總部 VIP 貴賓餐宴</h3>
                 <p class="content-text">2026 年 10 月，於企業總部辦公空間為 16 位 VIP 貴賓辦理西式料理餐宴，主廚團隊現場備餐與擺盤，適合「企業接待規格」相關報導取材。</p>
             </a>
-            <a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html" class="media-card" style="padding:1.5rem;display:block;">
+            <a href="case-xinzhuang-bbq-buffet-100-guests.html" class="media-card" style="padding:1.5rem;display:block;">
                 <h3>百人燒烤自助餐宴</h3>
                 <p class="content-text">新北豪宅社區約百人規模的自助式燒烤餐宴晚會，現場烹調與現場燒烤同時進行，適合「大型私人活動執行力」角度的報導取材。</p>
             </a>
@@ -363,7 +363,7 @@ function gtag_report_conversion_line(url) {
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
 
-    <script src="js/main.js?v=20261213b"></script>
+    <script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>

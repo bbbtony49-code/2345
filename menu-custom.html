@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -226,7 +226,7 @@ function gtag_report_conversion_line(url) {
             <p class="section-desc">客製化菜單的實際成品，涵蓋中式、台式與海鮮料理。菜單內容會依人數、季節與預算調整。</p>
         </div>
         <div class="gallery-grid" style="margin-top: 0;">
-<div class="gallery-item"><img src="/assets/images/tc-guotai-yhy-04.webp" srcset="/assets/images/tc-guotai-yhy-04-w480.webp 480w, /assets/images/tc-guotai-yhy-04.webp 960w" sizes="100vw" width="960" height="1280" alt="台中國泰頤湖苑中式餐宴：四巧拼盤前菜" loading="lazy"><div class="gallery-caption"><p>四巧拼盤前菜｜台中國泰頤湖苑中式餐宴</p></div></div>
+<div class="gallery-item"><img src="/assets/images/banquet-scene-15.svg" srcset="/assets/images/banquet-scene-15.svg 480w, /assets/images/banquet-scene-15.svg 960w" sizes="100vw" width="960" height="1280" alt="台中豪宅中式餐宴：四巧拼盤前菜" loading="lazy"><div class="gallery-caption"><p>四巧拼盤前菜｜台中豪宅中式餐宴</p></div></div>
 <div class="gallery-item"><img src="/assets/images/beitou-housewarming-20-06.webp" srcset="/assets/images/beitou-housewarming-20-06-w480.webp 480w, /assets/images/beitou-housewarming-20-06.webp 1280w" sizes="100vw" width="1280" height="960" alt="北投豪宅入厝宴：魚翅海鮮羹" loading="lazy"><div class="gallery-caption"><p>魚翅海鮮羹｜北投豪宅入厝宴</p></div></div>
 <div class="gallery-item"><img src="/assets/images/beitou-housewarming-20-10.webp" srcset="/assets/images/beitou-housewarming-20-10-w480.webp 480w, /assets/images/beitou-housewarming-20-10.webp 1280w" sizes="100vw" width="1280" height="960" alt="北投豪宅入厝宴：鮑魚料理" loading="lazy"><div class="gallery-caption"><p>鮑魚料理｜北投豪宅入厝宴</p></div></div>
 <div class="gallery-item"><img src="/assets/images/beitou-housewarming-20-11.webp" srcset="/assets/images/beitou-housewarming-20-11-w480.webp 480w, /assets/images/beitou-housewarming-20-11.webp 1280w" sizes="100vw" width="1280" height="961" alt="北投豪宅入厝宴：清蒸魚" loading="lazy"><div class="gallery-caption"><p>清蒸魚｜北投豪宅入厝宴</p></div></div>
@@ -358,7 +358,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-    <script src="js/main.js?v=20261213b"></script>
+    <script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>

@@ -48,10 +48,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -64,10 +64,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -183,7 +183,7 @@ function gtag_report_conversion_line(url) {
         <p class="content-text">台北的商務接待需求也相對頻繁，我們提供彈性配合上班日晚間或假日的到府時段，並依接待對象的層級調整菜單設計，從輕商務餐敘到正式高端宴請都能對應。</p>
         <div class="grid-3">
             <div class="media-card">
-                <div class="media-card-image"><img src="/assets/images/信義聯勤豪宅主廚備餐.webp" srcset="/assets/images/%E4%BF%A1%E7%BE%A9%E8%81%AF%E5%8B%A4%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90-w480.webp 480w, /assets/images/%E4%BF%A1%E7%BE%A9%E8%81%AF%E5%8B%A4%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90-w800.webp 800w, /assets/images/%E4%BF%A1%E7%BE%A9%E8%81%AF%E5%8B%A4%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90.webp 1080w" sizes="100vw" width="1080" height="794" alt="信義大安豪宅進駐" loading="lazy"></div>
+                <div class="media-card-image"><img src="/assets/images/信義區豪宅豪宅主廚備餐.webp" srcset="/assets/images/%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%B1%AA%E5%AE%85%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90-w480.webp 480w, /assets/images/%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%B1%AA%E5%AE%85%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90-w800.webp 800w, /assets/images/%E4%BF%A1%E7%BE%A9%E5%8D%80%E8%B1%AA%E5%AE%85%E8%B1%AA%E5%AE%85%E4%B8%BB%E5%BB%9A%E5%82%99%E9%A4%90.webp 1080w" sizes="100vw" width="1080" height="794" alt="信義大安豪宅進駐" loading="lazy"></div>
                 <div class="media-card-content"><span class="media-card-tag">豪宅實績</span><h3>信義大安豪宅進駐</h3><p>熟悉信義、大安豪宅社區貨梯申請與送菜動線，準時進場不打擾住戶。</p></div>
             </div>
             <div class="media-card">
@@ -610,7 +610,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-<script src="js/main.js?v=20261213b"></script>
+<script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>

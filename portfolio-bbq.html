@@ -42,10 +42,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -58,10 +58,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -208,7 +208,7 @@ function gtag_report_conversion_line(url) {
         <div class="gallery-item"><img src="/assets/images/BBQ頂級食材.webp" srcset="/assets/images/BBQ%E9%A0%82%E7%B4%9A%E9%A3%9F%E6%9D%90-w480.webp 480w, /assets/images/BBQ%E9%A0%82%E7%B4%9A%E9%A3%9F%E6%9D%90-w800.webp 800w, /assets/images/BBQ%E9%A0%82%E7%B4%9A%E9%A3%9F%E6%9D%90.webp 1109w" sizes="100vw" width="1109" height="1479" alt="BBQ 頂級食材" loading="lazy"><div class="gallery-caption"><p>頂級食材｜嚴選好料理</p></div></div>
         <div class="gallery-item"><img src="/assets/images/私廚烤肉外燴.webp" srcset="/assets/images/%E7%A7%81%E5%BB%9A%E7%83%A4%E8%82%89%E5%A4%96%E7%87%B4-w480.webp 480w, /assets/images/%E7%A7%81%E5%BB%9A%E7%83%A4%E8%82%89%E5%A4%96%E7%87%B4.webp 899w" sizes="100vw" width="899" height="1600" alt="私廚烤肉外燴" loading="lazy"><div class="gallery-caption"><p>私廚烤肉｜客製化服務</p></div></div>
     
-<div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-team-hero.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-team-hero-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-team-hero-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-team-hero.webp 1280w" sizes="100vw" width="1280" height="960" alt="舒苑主廚團隊於新莊壇悅豪宅百人燒烤自助餐宴合影" loading="lazy"><div class="gallery-caption"><p>新北新莊壇悅豪宅・百人燒烤自助餐宴｜現場全景</p></div></div>
+<div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-team-hero.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-team-hero-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-team-hero-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-team-hero.webp 1280w" sizes="100vw" width="1280" height="960" alt="舒苑主廚團隊於新莊宴會場地豪宅百人燒烤自助餐宴合影" loading="lazy"><div class="gallery-caption"><p>新北新莊宴會場地豪宅・百人燒烤自助餐宴｜現場全景</p></div></div>
 <div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-guests-queue.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-guests-queue-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-guests-queue-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-guests-queue.webp 960w" sizes="100vw" width="960" height="1280" alt="賓客排隊取餐" loading="lazy"><div class="gallery-caption"><p>賓客排隊取餐｜賓客現場</p></div></div>
 <div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-guests-buffet.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-guests-buffet-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-guests-buffet-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-guests-buffet.webp 960w" sizes="100vw" width="960" height="1280" alt="自助餐檯前的賓客" loading="lazy"><div class="gallery-caption"><p>自助餐檯前的賓客｜賓客現場</p></div></div>
 <div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-serving-guests.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-serving-guests-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-serving-guests-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-serving-guests.webp 960w" sizes="100vw" width="960" height="1280" alt="工作人員協助賓客取餐" loading="lazy"><div class="gallery-caption"><p>工作人員協助賓客取餐｜賓客現場</p></div></div>
@@ -234,7 +234,7 @@ function gtag_report_conversion_line(url) {
 <div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-buffet-table-wide.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-buffet-table-wide-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-buffet-table-wide-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-buffet-table-wide.webp 960w" sizes="100vw" width="960" height="1280" alt="自助長桌全景" loading="lazy"><div class="gallery-caption"><p>自助長桌全景｜現場團隊</p></div></div>
 <div class="gallery-item"><img src="/assets/images/xinzhuang-bbq-buffet-100-guests-backstage-prep.webp" srcset="/assets/images/xinzhuang-bbq-buffet-100-guests-backstage-prep-w480.webp 480w, /assets/images/xinzhuang-bbq-buffet-100-guests-backstage-prep-w800.webp 800w, /assets/images/xinzhuang-bbq-buffet-100-guests-backstage-prep.webp 960w" sizes="100vw" width="960" height="1280" alt="後場備餐" loading="lazy"><div class="gallery-caption"><p>後場備餐｜現場團隊</p></div></div>
 </section>
-    <section class="content-block"><h2 class="section-title">本頁作品的完整案例</h2><p class="content-text">以上作品皆來自實際執行的到府私廚案例，點進案例可看完整菜單、人數與服務流程。</p><div class="grid-3"><a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html" class="card"><h3>新北新莊壇悅豪宅・百人燒烤自助餐宴</h3><p>查看完整案例與菜單</p></a></div></section>
+    <section class="content-block"><h2 class="section-title">本頁作品的完整案例</h2><p class="content-text">以上作品皆來自實際執行的到府私廚案例，點進案例可看完整菜單、人數與服務流程。</p><div class="grid-3"><a href="case-xinzhuang-bbq-buffet-100-guests.html" class="card"><h3>新北新莊宴會場地豪宅・百人燒烤自助餐宴</h3><p>查看完整案例與菜單</p></a></div></section>
 
     <section class="section-header" style="background: var(--bg2);">
         <div>
@@ -254,7 +254,7 @@ function gtag_report_conversion_line(url) {
 <section class="content-block seo-premium"><h2 class="section-title">料理作品與現場呈現</h2><p class="content-text">舒苑的料理作品涵蓋日式無菜單、鐵板燒、BBQ、Fine Dining 與中式辦桌等形式。每種形式都依場地與人數調整，由主廚團隊到府現場製作。</p><p class="content-text">想確認日期與報價，請透過 LINE 或電話與專人聯繫，一般 24 小時內回覆；旺季與節慶建議提早預約。</p><div class="grid-3"><a href="menu-custom.html" class="card"><h3>客製化菜單設計</h3><p>依場合設計菜單</p></a><a href="private-chef.html" class="card"><h3>到府私廚服務</h3></a><a href="private-chef.html" class="card"><h3>到府私廚服務</h3><p>8 縣市服務內容</p></a><a href="faq-booking.html" class="card"><h3>預約須知</h3><p>提前多久預約</p></a></div><div class="section-cta"><a href="contact.html" class="btn">立即預約</a><a href="https://lin.ee/Tns33CH" class="btn">💬 LINE 諮詢</a></div></section>
 
 <!--seo-depth-->
-    <section class="seo-depth"><div class="content-block"><p class="content-text">最新烤肉自助餐案例：<a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>（2026 年 9 月 27 日，約 100 位賓客）。</p>
+    <section class="seo-depth"><div class="content-block"><p class="content-text">最新烤肉自助餐案例：<a href="case-xinzhuang-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>（2026 年 9 月 27 日，約 100 位賓客）。</p>
         <h2 class="section-title">BBQ 烤肉的規劃重點</h2><p class="content-text">場地：戶外需確認通風、電力與火源安全。</p><p class="content-text">菜色：肉類、海鮮與蔬菜的比例，以及醬料與配菜。</p><p class="content-text">人力：烤台與補菜人員要匹配人數。</p><h3 class="section-title" style="font-size:1.1rem;margin-top:1.5rem;">下雨怎麼辦？</h3><p class="content-text">建議準備雨備方案或遮蔽空間。</p><p class="content-text">延伸了解：<a href="pricing-private-chef.html">價格說明</a>｜<a href="faq-booking.html">預約須知</a>｜<a href="safety-trust.html">安心指南</a>｜<a href="private-chef.html">8 縣市到府私廚服務</a></p></div></section>
 
     <section class="cta-section">

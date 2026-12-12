@@ -48,10 +48,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -64,10 +64,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -236,7 +236,7 @@ function gtag_report_conversion_line(url) {
 
     <!--seo-depth2-->
     <section class="content-block">
-        <p class="content-text">新北最新案例：<a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>，團隊於新莊壇悅豪宅為約百人晚會提供現場烹調與現場燒烤。</p>
+        <p class="content-text">新北最新案例：<a href="case-xinzhuang-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>，團隊於新莊宴會場地豪宅為約百人晚會提供現場烹調與現場燒烤。</p>
         <p class="content-text">淡水最新案例：<a href="case-tamsui-mansion-chinese-western-banquet-12-guests.html">淡水豪宅 12 位中西式套餐</a>（2026 年 10 月 10 日）。</p>
         <h2 class="section-title">新北到府私廚價格參考</h2>
         <p class="content-text">以下為常見規模的參考起價，詳細說明請見<a href="/pricing-private-chef.html">到府私廚價格</a>。新北場次的實際報價，會依人數、菜色與食材等級、場地條件與交通安排確認。</p>

@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -229,7 +229,7 @@ function gtag_report_conversion_line(url) {
     <section style="background: var(--bg2);">
         <div class="section-header">
             <span class="section-sub">Pricing</span>
-            <p class="content-text">想看百人自助餐宴的實際執行？請參考<a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>：2026 年 9 月 27 日，新北新莊豪宅社區約百人的自助式燒烤晚會。</p>
+            <p class="content-text">想看百人自助餐宴的實際執行？請參考<a href="case-xinzhuang-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>：2026 年 9 月 27 日，新北新莊豪宅社區約百人的自助式燒烤晚會。</p>
         <h2 class="section-title">更多價格資訊</h2>
         </div>
         <div class="grid-3">
@@ -257,7 +257,7 @@ function gtag_report_conversion_line(url) {
             <details class="faq-item"><summary><h3>BUFFET 自助餐外燴價格大約多少？</h3></summary><p>頂級 BUFFET（30 人起、標準品項）每人 NT$1,980；頂級尊榮 BUFFET（含現切料理站）每人 NT$2,680 起。生蠔吧、甜點吧、和牛料理站等加值食材另計，價格已含出餐服務人力與基礎補菜服務。</p></details>
             <details class="faq-item"><summary><h3>BUFFET 要提前多久預約？</h3></summary><p>大型企業春酒尾牙建議提前 1 個月以上預約，旺季（農曆年前後）檔期尤其搶手。</p></details>
             <details class="faq-item"><summary><h3>BUFFET 適合哪些場合？</h3></summary><p>企業春酒尾牙、婚宴、社區聯誼與大型家族聚會，適合需要彈性用餐時間、賓客可自由走動交流的場合。</p></details>
-            <details class="faq-item"><summary><h3>有實際案例可以參考嗎？</h3></summary><p>可以參考 2026 年 9 月 27 日新北新莊豪宅社區約百人的自助式燒烤晚會，詳見<a href="/case-xinzhuang-tanyue-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>。</p></details>
+            <details class="faq-item"><summary><h3>有實際案例可以參考嗎？</h3></summary><p>可以參考 2026 年 9 月 27 日新北新莊豪宅社區約百人的自助式燒烤晚會，詳見<a href="/case-xinzhuang-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>。</p></details>
         </div>
     </section>
     <script type="application/ld+json">
@@ -408,7 +408,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-    <script src="js/main.js?v=20261213b"></script>
+    <script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>
