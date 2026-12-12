@@ -37,10 +37,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -53,10 +53,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -250,7 +250,7 @@ function gtag_report_conversion_line(url) {
     </section>
     <section class="content-block">
         <h2 class="section-title">百人規模的執行重點</h2>
-        <p class="content-text">人數較多時，出餐溫度與速度是最大的挑戰。我們會依場地動線與桌數，建議分區出餐，或以自助餐搭配部分桌菜的混合形式；自助式也需要對應增加補菜頻率與現場人力，避免熱門品項提早見底。想先看百人規模自助餐宴的實際執行，可以參考<a href="/case-xinzhuang-tanyue-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>（2026 年 9 月 27 日，非婚宴場合）。</p>
+        <p class="content-text">人數較多時，出餐溫度與速度是最大的挑戰。我們會依場地動線與桌數，建議分區出餐，或以自助餐搭配部分桌菜的混合形式；自助式也需要對應增加補菜頻率與現場人力，避免熱門品項提早見底。想先看百人規模自助餐宴的實際執行，可以參考<a href="/case-xinzhuang-bbq-buffet-100-guests.html">新莊豪宅百人燒烤自助餐宴案例</a>（2026 年 9 月 27 日，非婚宴場合）。</p>
     </section>
     <section class="content-block">
         <h2 class="section-title">預約與報價</h2>
@@ -386,7 +386,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-<script src="js/main.js?v=20261213b"></script>
+<script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>

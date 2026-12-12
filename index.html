@@ -459,10 +459,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -475,10 +475,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -955,7 +955,7 @@ function gtag_report_conversion_line(url) {
                 <div class="case-image"><span class="case-tag">豪宅家宴・到府私廚晚宴</span><span class="case-date">2026 / 12 / 05</span>
                     <img src="/assets/images/taoyuan-mansion-dinner-5-hero.svg" srcset="/assets/images/taoyuan-mansion-dinner-5-hero-w480.svg 480w, /assets/images/taoyuan-mansion-dinner-5-hero.svg 960w" sizes="(max-width: 768px) 100vw, 33vw" width="960" height="1162" alt="桃園豪宅：豪宅家宴・到府私廚晚宴" loading="lazy"></div>
                 <div class="case-content"><h3>桃園豪宅到府私廚晚宴</h3><p>桃園豪宅 5 位貴賓到府私廚晚宴，賓客滿意並已預約再次相聚。</p></div></a>
-<a href="case-taichung-guotai-yihuyuan-chinese-banquet.html" class="case-card">
+<a href="case-taichung-luxury-residence-chinese-banquet.html" class="case-card">
                 <div class="case-image">
                     <span class="case-tag">中式餐宴</span>
                     <span class="case-date">2026 / 10 / 26</span>
@@ -998,7 +998,7 @@ function gtag_report_conversion_line(url) {
                 </div>
                 <div class="case-content"><h3>天母老主顧中式家宴</h3><p>天母老主顧住家，6 位賓客的中式套餐家宴，排翅、精品和牛與鮑魚。</p></div>
             </a>
-<a href="case-xinzhuang-tanyue-bbq-buffet-100-guests.html" class="case-card">
+<a href="case-xinzhuang-bbq-buffet-100-guests.html" class="case-card">
                 <div class="case-image">
                     <span class="case-tag">新莊豪宅百人燒烤自助餐宴</span>
                     <span class="case-date">2026 / 09 / 27</span>
@@ -1424,7 +1424,7 @@ function gtag_report_conversion_line(url) {
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
 
-    <script src="js/main.js?v=20261213b" defer></script>
+    <script src="js/main.js?v=20261213c" defer></script>
 
     <script>
     (function(){

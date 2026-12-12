@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -137,7 +137,7 @@ function gtag_report_conversion_line(url) {
         <div class="section-cta"><a href="pricing-private-chef.html" class="btn">價格參考</a><a href="portfolio.html" class="btn">更多服務案例</a><a href="contact.html" class="btn">立即預約</a></div>
     </section>
     <section style="background: var(--bg2);"><div class="section-header"><span class="section-sub">Related</span><h2 class="section-title">相關內容</h2></div><div class="grid-3"><a href="case-linkou-private-clubhouse-teppanyaki-hotpot-15-guests.html" class="card"><h3>林口私人招待所鐵板燒火鍋</h3></a><a href="corporate-catering-cases.html" class="card"><h3>企業外燴案例</h3></a><a href="menu-western.html" class="card"><h3>西式套餐菜單</h3></a><a href="portfolio.html" class="card"><h3>服務案例</h3></a></div></section>
-    </main>
+    <section id="p0-case-conversion" class="content-block"><h2>想辦一場同規模餐宴？</h2><p>公開低消 NT$38,000 起、訂金 50%，價格以活動總價計、不換算每人，依照需求規劃報價；24 小時內回覆。先看<a href="/safety-trust.html">安心指南（登記・保險・發票）</a>，再提供日期、地點、人數與預算。</p><p><a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="btn btn-solid">LINE 諮詢預約</a> <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');">電話 0911-247-783</a></p></section></main>
 <footer>
     <div class="footer-top">
         <div class="footer-brand">
@@ -223,7 +223,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-<script src="js/main.js?v=20261213b"></script>
+<script src="js/main.js?v=20261213c"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "私人招待所啟用宴可以到府辦理嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。團隊會事先確認備餐空間、動線與出入規定，自備食材、餐具與烹調器具到府。"}}, {"@type": "Question", "name": "套餐菜色可以依賓客口味客製嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。依人數、預算與飲食禁忌規劃菜單，依照需求規劃報價。"}}, {"@type": "Question", "name": "企業餐宴可以開立發票嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，舒苑為登記立案的業者，可開立統一發票並支援企業對公匯款。"}}, {"@type": "Question", "name": "需要提前多久預約？", "acceptedAnswer": {"@type": "Answer", "text": "建議提早洽詢檔期，旺季檔期較滿，確認日期後以訂金 50% 鎖檔。"}}]}</script>
 <script src="/js/ga4-events.js" defer></script>
 </body>

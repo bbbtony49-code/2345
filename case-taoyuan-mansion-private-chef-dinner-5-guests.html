@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -137,7 +137,7 @@ function gtag_report_conversion_line(url) {
         <div class="section-cta"><a href="pricing-private-chef.html" class="btn">價格參考</a><a href="portfolio.html" class="btn">更多服務案例</a><a href="contact.html" class="btn">立即預約</a></div>
     </section>
     <section style="background: var(--bg2);"><div class="section-header"><span class="section-sub">Related</span><h2 class="section-title">相關內容</h2></div><div class="grid-3"><a href="case-taoyuan-chairman-clubhouse-opening-banquet.html" class="card"><h3>桃園董事長招待所啟用餐宴</h3></a><a href="family-banquet-cases.html" class="card"><h3>豪宅家宴案例</h3></a><a href="menu.html" class="card"><h3>菜單方案</h3></a><a href="portfolio.html" class="card"><h3>服務案例</h3></a></div></section>
-    </main>
+    <section id="p0-case-conversion" class="content-block"><h2>想辦一場同規模餐宴？</h2><p>公開低消 NT$38,000 起、訂金 50%，價格以活動總價計、不換算每人，依照需求規劃報價；24 小時內回覆。先看<a href="/safety-trust.html">安心指南（登記・保險・發票）</a>，再提供日期、地點、人數與預算。</p><p><a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="btn btn-solid">LINE 諮詢預約</a> <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');">電話 0911-247-783</a></p></section></main>
 <footer>
     <div class="footer-top">
         <div class="footer-brand">
@@ -223,7 +223,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-<script src="js/main.js?v=20261213b"></script>
+<script src="js/main.js?v=20261213c"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "豪宅家宴幾位賓客可以預約？", "acceptedAnswer": {"@type": "Answer", "text": "依需求規劃，5 位小型家宴至大型餐宴皆可洽詢，依照需求規劃報價。"}}, {"@type": "Question", "name": "主廚會到府現場烹調嗎？", "acceptedAnswer": {"@type": "Answer", "text": "會。團隊自備食材、餐具與烹調器具到府，現場烹調擺盤。"}}, {"@type": "Question", "name": "餐後會清潔恢復原狀嗎？", "acceptedAnswer": {"@type": "Answer", "text": "會。餐後清潔恢復原狀是服務的一部分。"}}, {"@type": "Question", "name": "如何預約？", "acceptedAnswer": {"@type": "Answer", "text": "透過 LINE 或電話洽詢日期、地點與人數，24 小時內回覆。"}}]}</script>
 <script src="/js/ga4-events.js" defer></script>
 </body>

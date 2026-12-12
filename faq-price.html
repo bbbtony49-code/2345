@@ -41,10 +41,10 @@ function gtag_report_conversion_phone(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/x34qCJy8380cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -57,10 +57,10 @@ function gtag_report_conversion_line(url) {
             window.location = url;
         }
     };
-    setTimeout(callback, 1200);
+    setTimeout(callback, 250);
     gtag('event', 'conversion', {
         'send_to': ['AW-11459072287/OO6CCLSOzcgcEJ-ijtgq', 'AW-11459072287/5SWLCIKn980cEJ-ijtgq'],
-        'event_callback': callback
+        'transport_type': 'beacon', 'event_timeout': 250, 'transport_type': 'beacon', 'event_timeout': 250, 'event_callback': callback
     });
     return false;
 }
@@ -282,7 +282,7 @@ function gtag_report_conversion_line(url) {
     </section>
 
     
-</main>
+<section id="p0-standard-20261213" class="content-block"><h2>費用包含與另計（全站統一）</h2><table><thead><tr><th>項目</th><th>包含</th><th>另計／確認</th></tr></thead><tbody><tr><td>主廚與外場</td><td>報價單列明之主廚、外場人力</td><td>指定主廚、加派人力、延長時數</td></tr><tr><td>食材與餐具</td><td>菜單食材、餐具餐盤、器具</td><td>特殊指定食材、酒水</td></tr><tr><td>運送與清潔</td><td>服務縣市內運送、餐後清潔恢復原狀</td><td>偏遠場地、特殊搬運與場地費</td></tr><tr><td>保障</td><td>產品責任保險、統一發票</td><td>刷卡方式於報價時確認</td></tr></tbody></table><h2>價格標準答案</h2><p>6–8 人家宴 NT$38,000 起、10–15 人企業宴席 NT$48,000 起、VIP 頂級餐宴 NT$68,000 起、20 人以上大型活動 NT$180,000 以上；16–19 人依菜色、人力與場地規格報價。價格以活動總價計、不換算每人，公開低消 NT$38,000 起、訂金 50%，依照需求規劃報價。服務台北、新北、桃園、新竹、苗栗、台中、宜蘭、高雄共 8 縣市，24 小時內回覆。</p></section></main>
 <footer>
     <div class="footer-top">
         <div class="footer-brand">
@@ -368,7 +368,7 @@ function gtag_report_conversion_line(url) {
     <a href="tel:0911247783" onclick="return gtag_report_conversion_phone('tel:0911247783');" class="floating-btn">📞</a>
     <a href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion_line('https://lin.ee/Tns33CH');" class="floating-btn">💬</a>
 </div>
-    <script src="js/main.js?v=20261213b"></script>
+    <script src="js/main.js?v=20261213c"></script>
 <script src="/js/ga4-events.js" defer></script>
 </body>
 </html>
