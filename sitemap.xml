@@ -775,11 +775,7 @@
 <lastmod>2026-11-26</lastmod>
 <priority>0.8</priority>
 </url>
-<url>
-<loc>https://shuyuan-chef.com/blog/index.html</loc>
-<lastmod>2026-12-07</lastmod>
-<priority>0.6</priority>
-</url>
+
 <url>
 <loc>https://shuyuan-chef.com/en/index.html</loc>
 <lastmod>2026-12-07</lastmod>
@@ -1516,7 +1512,7 @@
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://shuyuan-chef.com/case-chenbro-vip-chinese-banquet-13-guests.html</loc>
+<loc>https://shuyuan-chef.com/case-tech-enterprise-vip-chinese-banquet-13-guests.html</loc>
 <lastmod>2026-11-26</lastmod>
 <priority>0.7</priority>
 </url>
@@ -1595,4 +1591,4 @@
 <lastmod>2026-12-13</lastmod>
 <priority>0.6</priority>
 </url>
-<url><loc>https://shuyuan-chef.com/taipei-private-chef-price-guide.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url><url><loc>https://shuyuan-chef.com/guest-review.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url><url><loc>https://shuyuan-chef.com/about.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url></urlset>
+<url><loc>https://shuyuan-chef.com/taipei-private-chef-price-guide.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url><url><loc>https://shuyuan-chef.com/guest-review.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url><url><loc>https://shuyuan-chef.com/about.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url></urlset>
