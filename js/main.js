@@ -15,3 +15,18 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
   window.gtag_report_conversion_phone=function(url){return go(url,'phone');};
   window.gtag_report_conversion_line=function(url){return go(url,'line');};
 })();
+
+/* 2026-12-14 全站統一右下角：電話/LINE 下方補查看檔期（原本方形金色樣式） */
+document.addEventListener("DOMContentLoaded",function(){
+  var cta=document.querySelector(".floating-cta");
+  if(!cta){
+    cta=document.createElement("div");cta.className="floating-cta";
+    cta.innerHTML='<a href="tel:0911247783" class="floating-btn" aria-label="撥打電話">📞</a><a href="https://lin.ee/Tns33CH" class="floating-btn" aria-label="LINE 諮詢">💬</a>';
+    document.body.appendChild(cta);
+  }
+  if(!cta.querySelector('a[href$="schedule.html"]')){
+    var a=document.createElement("a");
+    a.href="/schedule.html";a.className="floating-btn schedule-btn";a.textContent="查看檔期";a.setAttribute("aria-label","查看檔期");
+    cta.appendChild(a);
+  }
+});
