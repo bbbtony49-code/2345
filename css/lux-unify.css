@@ -70,3 +70,13 @@ main img{border-radius:4px}
 #navbar .logo-text{color:#f3d27a!important;font-weight:700}
 @media(max-width:1024px){#navbar .nav-links,#navbar .lang-switch{display:none!important}#navbar .nav-cta{margin-left:auto!important;padding:9px 14px!important}}
 @media(max-width:400px){#navbar .logo-text{font-size:14px!important;letter-spacing:.1em!important}#navbar .nav-cta{font-size:12px!important;padding:8px 10px!important}}
+
+/* 頂欄驗證修復 20261214e：漢堡回頂欄內右側（hm-btn在navbar外，須fixed對齊頂欄）、CTA不被擠出 */
+@media(max-width:1024px){
+ #navbar{padding:10px 62px 10px 16px!important;min-height:64px;box-sizing:border-box}
+ .hm-btn{position:fixed!important;top:13px!important;right:12px!important;left:auto!important;z-index:1003!important;margin:0!important}
+ #navbar .nav-toggle{margin-left:auto!important}
+ #navbar .nav-cta{margin-left:auto!important}
+ .sixnav a{border-radius:2px!important}
+}
+@media(min-width:1025px){.hm-btn{display:none!important}}
