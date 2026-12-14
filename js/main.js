@@ -31,10 +31,25 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 
-;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214h';document.head.appendChild(l)}})();
+;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214i';document.head.appendChild(l)}})();
 ;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
  var nav=document.getElementById('navbar');
  if(!nav){nav=document.createElement('nav');nav.id='navbar';nav.innerHTML='<a href="/" class="logo"><img src="/assets/images/logo-256.webp" width="42" height="42" alt="舒苑飲食文化"><span class="logo-text">舒苑飲食文化<span class="logo-en">｜Luxury Private Chef</span></span></a><div class="nav-links"><a href="/">首頁</a><a href="/private-chef.html">到府私廚</a><a href="/services.html">服務項目</a><a href="/chef.html">主廚介紹</a><a href="/portfolio.html">服務實例</a><a href="/menu.html">菜單方案</a><a href="/ingredients.html">嚴選食材</a><a href="/areas.html">服務地區</a><a href="/faq.html">Q&A</a></div><a href="/en/" class="lang-switch">EN</a><a href="/contact.html" class="nav-cta">預約諮詢</a>';document.body.insertBefore(nav,document.body.firstChild);document.body.style.paddingTop='72px';return}
  if(!nav.querySelector('.logo')){var a=document.createElement('a');a.href='/';a.className='logo';a.innerHTML='<img src="/assets/images/logo-256.webp" width="42" height="42" alt="舒苑飲食文化"><span class="logo-text">舒苑飲食文化</span>';nav.insertBefore(a,nav.firstChild)}
  if(!nav.querySelector('.nav-cta')){var c=document.createElement('a');c.href='/contact.html';c.className='nav-cta';c.textContent='預約諮詢';nav.appendChild(c)}
+})})();
+/* 20261214i-header-normalize */
+;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
+ var nav=document.getElementById('navbar'); if(!nav)return;
+ var logo=nav.querySelector('.logo');
+ if(logo&&!logo.querySelector('.logo-text')){var t=document.createElement('span');t.className='logo-text';t.textContent='舒苑飲食文化';logo.appendChild(t)}
+ var links=nav.querySelector('.nav-links');
+ var tog=nav.querySelector('.nav-toggle,.hm-btn');
+ if(!tog){tog=document.createElement('button');tog.className='nav-toggle';tog.setAttribute('aria-label','開啟導覽');tog.innerHTML='<span></span>'}
+ if(!tog.querySelector('span'))tog.innerHTML='<span></span>';
+ var lang=nav.querySelector('.lang-switch');
+ if(!lang){lang=document.createElement('a');lang.href='/en/';lang.className='lang-switch';lang.textContent='EN'}
+ var cta=nav.querySelector('.nav-cta');
+ if(!cta){cta=document.createElement('a');cta.href='/contact.html';cta.className='nav-cta';cta.textContent='預約諮詢'}
+ [logo,links,tog,lang,cta].forEach(function(el){if(el)nav.appendChild(el)});
 })})();

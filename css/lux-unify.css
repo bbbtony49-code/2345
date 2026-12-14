@@ -151,3 +151,40 @@ main img{border-radius:4px}
  #navbar .lang-switch{padding:5px 6px!important}
  #navbar .nav-cta{padding:7px 8px!important;font-size:12px!important}
 }
+
+/* 全站頂欄最終統一 20261214i：首頁+全分頁照範本 logo+舒苑飲食文化｜漢堡｜EN｜預約諮詢 */
+#navbar{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:1000!important;display:flex!important;align-items:center!important;gap:10px!important;padding:10px 16px!important;background:#0a0908!important;border-bottom:1px solid rgba(212,175,55,.45)!important;box-shadow:0 10px 30px rgba(0,0,0,.45)!important;box-sizing:border-box!important}
+#navbar .logo{order:1!important;display:inline-flex!important;align-items:center!important;gap:9px!important;text-decoration:none!important;flex:0 1 auto!important;min-width:0!important;margin:0!important}
+#navbar .logo img{width:42px!important;height:42px!important;object-fit:contain!important;border:1px solid rgba(212,175,55,.55)!important;border-radius:8px!important;background:#111!important;padding:3px!important;box-sizing:border-box!important;flex:0 0 auto!important}
+#navbar .logo-text{color:#f3d27a!important;font-family:'Noto Serif TC','Songti TC',serif!important;font-size:16px!important;letter-spacing:.14em!important;white-space:nowrap!important}
+#navbar .logo-en{color:#ffe9a8!important;font-size:11px!important;letter-spacing:.1em!important}
+#navbar .nav-links{order:2!important;display:flex!important;align-items:center!important;gap:2px!important;margin-left:auto!important}
+#navbar .nav-links a{color:#e8dfc8!important;background:transparent!important;text-decoration:none!important;font-size:13px!important;letter-spacing:.08em!important;padding:9px 10px!important;border-radius:2px!important;white-space:nowrap!important}
+#navbar .nav-links a:hover,#navbar .nav-links a.active{color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#b98a1e)!important}
+#navbar .nav-toggle,#navbar .hm-btn{order:3!important;position:relative!important;top:auto!important;right:auto!important;width:40px!important;height:40px!important;min-width:40px!important;flex:0 0 40px!important;margin:0!important;padding:0!important;border:0!important;border-radius:2px!important;background:transparent!important;cursor:pointer!important}
+#navbar .nav-toggle span,#navbar .hm-btn span{content:""!important;display:block!important;width:26px!important;height:3px!important;background:#fff!important;position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;border-radius:2px!important}
+#navbar .nav-toggle span::before,#navbar .nav-toggle span::after,#navbar .hm-btn span::before,#navbar .hm-btn span::after{content:""!important;display:block!important;width:26px!important;height:3px!important;background:#fff!important;position:absolute!important;left:0!important;border-radius:2px!important;transform:none!important}
+#navbar .nav-toggle span::before,#navbar .hm-btn span::before{top:-9px!important}
+#navbar .nav-toggle span::after,#navbar .hm-btn span::after{top:9px!important}
+#navbar .lang-switch{order:4!important;display:inline-flex!important;align-items:center!important;color:#f3d27a!important;border:1px solid rgba(212,175,55,.8)!important;border-radius:2px!important;padding:8px 11px!important;font-size:13px!important;letter-spacing:.14em!important;text-decoration:none!important;white-space:nowrap!important;background:transparent!important;flex:0 0 auto!important}
+#navbar .nav-cta{order:5!important;display:inline-flex!important;align-items:center!important;color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#c9a227)!important;border:1px solid #ffe9a8!important;border-radius:2px!important;padding:10px 15px!important;margin:0!important;font-size:14px!important;font-weight:800!important;letter-spacing:.1em!important;text-decoration:none!important;white-space:nowrap!important;box-shadow:0 2px 0 #8f0016!important;flex:0 0 auto!important}
+@media(min-width:1025px){#navbar .nav-toggle,#navbar .hm-btn{display:none!important}}
+@media(max-width:1024px){
+ #navbar{justify-content:space-between!important;gap:6px!important;padding:9px 12px!important}
+ #navbar .nav-links{display:none!important}
+ #navbar .logo-en{display:none!important}
+ #navbar .logo img{width:38px!important;height:38px!important}
+ #navbar .logo-text{font-size:15px!important;letter-spacing:.08em!important}
+ #navbar .nav-toggle,#navbar .hm-btn{display:block!important;margin-left:auto!important}
+ #navbar .lang-switch{padding:7px 9px!important;font-size:12px!important}
+ #navbar .nav-cta{padding:9px 11px!important;font-size:13px!important}
+}
+@media(max-width:400px){
+ #navbar{gap:4px!important;padding:8px!important}
+ #navbar .logo{gap:6px!important}
+ #navbar .logo img{width:34px!important;height:34px!important}
+ #navbar .logo-text{font-size:13px!important;letter-spacing:.04em!important}
+ #navbar .nav-toggle,#navbar .hm-btn{width:34px!important;min-width:34px!important;flex-basis:34px!important}
+ #navbar .lang-switch{padding:6px 7px!important}
+ #navbar .nav-cta{padding:8px 9px!important;font-size:12px!important;letter-spacing:.05em!important}
+}
