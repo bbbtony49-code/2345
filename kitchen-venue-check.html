@@ -101,4 +101,38 @@ label{letter-spacing:.04em}
 .mnav{border-radius:999px!important;padding:10px 20px!important}
 @media(max-width:640px){main{padding:64px 14px 104px!important}.card,.month{padding:22px 16px!important;border-radius:16px!important}.cal{gap:5px!important}.day{min-height:70px!important;border-radius:11px!important;padding:7px 1px!important}.day .num{font-size:18px!important}.day .st{font-size:10px!important;padding:2px 5px!important;letter-spacing:0!important}.cal-legend span{font-size:14px;padding:8px 13px}h1{padding-left:14px!important}}
 </style>
-</body></html>
+<style id="luxury-mobile-fix-v3">
+html,body{overflow-x:hidden!important;max-width:100%}
+*{box-sizing:border-box}
+img,table,input,select,textarea,button{max-width:100%}
+main{width:100%;max-width:920px!important;margin:0 auto!important;padding:84px 22px 130px!important}
+h1{font-size:clamp(28px,4.6vw,44px)!important;line-height:1.35!important;letter-spacing:.03em!important;overflow-wrap:anywhere}
+h2{font-size:clamp(21px,3vw,28px)!important;line-height:1.45!important}
+.lead{font-size:17px!important;line-height:1.9!important}
+.sixnav{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px!important}
+.sixnav a{text-align:center;padding:10px 6px!important;font-size:15px;white-space:nowrap}
+.card,.month{border-radius:14px!important;padding:24px!important;margin:18px 0!important;overflow:hidden}
+.grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))!important;gap:14px!important}
+img{display:block;width:100%;height:auto;object-fit:cover;border-radius:12px}
+.founder{object-fit:contain!important;max-height:520px!important;background:#111}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 10px!important;line-height:1.6;vertical-align:top}
+.meal-chips,.occasion-chips,.time-chips{display:flex;flex-wrap:wrap;gap:8px}
+.meal-chip,.occasion-chip,.time-chip{flex:1 1 30%;text-align:center;padding:11px 6px!important;line-height:1.4;cursor:pointer}
+input,select,textarea{width:100%!important;font-size:16px!important;padding:13px!important}
+.cal{gap:5px!important}.day{min-width:0!important;padding:7px 1px!important}.day .st{white-space:nowrap}
+.floating-cta{right:8px!important;z-index:90!important}
+@media(max-width:640px){
+ main{padding:72px 14px 150px!important}
+ h1{font-size:27px!important;padding-left:14px!important}
+ .lead{font-size:16px!important}
+ .sixnav{grid-template-columns:repeat(3,1fr)}
+ .sixnav a{font-size:14px;padding:9px 2px!important}
+ .card,.month{padding:18px 14px!important}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ th,td{min-width:104px;font-size:14px}
+ .meal-chip,.occasion-chip,.time-chip{flex-basis:44%;font-size:15px}
+ .cal{gap:3px!important}.day,.blank{min-height:56px!important}.day .num{font-size:16px!important}.day .st{font-size:9px!important;letter-spacing:0!important}
+ .floating-cta{right:6px!important;transform:scale(.92);transform-origin:bottom right}
+}
+</style></body></html>
