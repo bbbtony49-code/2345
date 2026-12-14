@@ -206,3 +206,9 @@ main img{border-radius:4px}
 #navbar .nav-toggle.active span,#navbar .hm-btn.active span{background:transparent!important}
 #navbar .nav-toggle.active span::before,#navbar .hm-btn.active span::before{top:0!important;transform:rotate(45deg)!important}
 #navbar .nav-toggle.active span::after,#navbar .hm-btn.active span::after{top:0!important;transform:rotate(-45deg)!important}
+
+/* 20261214k logo text + original color (schedule template) */
+#navbar .logo img{filter:none!important}
+#navbar .logo-text{display:block!important;color:#f3d27a!important;max-width:none!important;overflow:visible!important}
+@media(max-width:768px){#navbar .logo-text{display:block!important;font-size:14px!important;letter-spacing:.06em!important}}
+@media(max-width:400px){#navbar .logo-text{font-size:13px!important;letter-spacing:.03em!important}}
