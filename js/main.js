@@ -31,4 +31,4 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 
-;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214b';document.head.appendChild(l)}})();
+;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214c';document.head.appendChild(l)}})();

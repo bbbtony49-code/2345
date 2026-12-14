@@ -46,3 +46,16 @@ main img{border-radius:4px}
 /* lux-verify 20261214b：分頁方形金框，手機一眼可見已統一 */
 #navbar .nav-links a{border:1px solid rgba(212,175,55,.28)}
 #navbar{border-bottom:2px solid var(--lux-gold)}
+/* 漢堡精品小四方 20261214c：回頂欄內、右側內縮，不再固定飄右邊 */
+.hm-btn,#navbar .nav-toggle{position:relative!important;top:auto!important;right:auto!important;left:auto!important;width:38px!important;height:38px!important;min-width:38px;padding:0!important;margin:0 0 0 10px!important;border:1px solid rgba(212,175,55,.55)!important;border-radius:2px!important;background:rgba(212,175,55,.06)!important;box-shadow:none!important;flex:0 0 38px;align-self:center}
+.hm-btn span,.hm-btn span::before,.hm-btn span::after,#navbar .nav-toggle span,#navbar .nav-toggle span::before,#navbar .nav-toggle span::after{width:18px!important;height:1.5px!important;left:50%!important;background:#e9cf7a!important;transform:translate(-50%,-50%)!important;transition:.25s}
+.hm-btn span,#navbar .nav-toggle span{top:50%!important}
+.hm-btn span::before,#navbar .nav-toggle span::before{top:-6px!important}
+.hm-btn span::after,#navbar .nav-toggle span::after{top:6px!important}
+.hm-btn:hover,#navbar .nav-toggle:hover,.hm-btn.active,#navbar .nav-toggle.active{background:linear-gradient(145deg,#f5d67b,#b98a1e)!important;border-color:#ffe9a8!important}
+.hm-btn:hover span,.hm-btn:hover span::before,.hm-btn:hover span::after,#navbar .nav-toggle:hover span,#navbar .nav-toggle:hover span::before,#navbar .nav-toggle:hover span::after,.hm-btn.active span::before,.hm-btn.active span::after,#navbar .nav-toggle.active span::before,#navbar .nav-toggle.active span::after{background:#140e02!important}
+.hm-btn.active span,#navbar .nav-toggle.active span{background:transparent!important}
+.hm-btn.active span::before,#navbar .nav-toggle.active span::before{top:0!important;transform:translate(-50%,-50%) rotate(45deg)!important}
+.hm-btn.active span::after,#navbar .nav-toggle.active span::after{top:0!important;transform:translate(-50%,-50%) rotate(-45deg)!important}
+@media(max-width:1024px){#navbar{padding:10px 16px!important}.hm-btn,#navbar .nav-toggle{display:block!important}}
+@media(min-width:1025px){.hm-btn,#navbar .nav-toggle{display:none!important}}
