@@ -8,3 +8,35 @@ img[src$=".webp"]:not([src*="logo"]){filter:brightness(1.03) contrast(1.18) satu
 .floating-btn{width:50px;height:50px;border-radius:2px;background:rgba(212,175,55,.98);color:#1a1a1a;display:flex;align-items:center;justify-content:center;font-size:1.25rem;box-shadow:0 3px 12px rgba(212,175,55,.2);border:1px solid rgba(212,175,55,.5);font-weight:700;text-decoration:none}
 .floating-btn.schedule-btn{width:auto;height:auto;min-height:42px;padding:10px 14px;font-size:14px;letter-spacing:.08em}
 @media(max-width:768px){.floating-cta{right:6px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important}.floating-btn{width:42px;height:42px;font-size:1.05rem}.floating-btn.schedule-btn{width:auto;height:auto;min-height:42px;padding:10px 12px;font-size:14px}}
+
+/* 2026-12-14 全站排版層：電腦/手機字體段落整齊（低特異度，不覆蓋各頁專屬版型） */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip;text-rendering:optimizeLegibility}
+:where(p,li,td,th,figcaption,summary){line-height:1.85;text-wrap:pretty;overflow-wrap:break-word;line-break:strict}
+:where(h1,h2,h3,h4){text-wrap:balance;line-height:1.38;overflow-wrap:break-word}
+:where(section){padding-block:clamp(3rem,7vw,5.2rem)}
+:where(.content-text,.seo-info p,.seo-depth p,.seo-premium p,.faq-item p){max-width:46em;margin-inline:auto}
+:where(img,video,iframe,svg){max-width:100%}
+:where(iframe,video){height:auto}
+:where(input,select,textarea,button){font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:768px){
+ body{font-size:16px;letter-spacing:.01em}
+ :where(section){padding-inline:20px}
+ :where(h1){font-size:clamp(1.65rem,7vw,2.1rem);letter-spacing:.03em}
+ :where(h2,.section-title){font-size:clamp(1.4rem,6vw,1.8rem);letter-spacing:.04em}
+ :where(h3){font-size:1.15rem}
+ :where(p,li){line-height:1.82}
+ .content-text{font-size:1rem!important;line-height:1.85!important}
+ :where(table){display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ :where(th,td){min-width:7em}
+ :where(input,select,textarea){font-size:16px}
+ :where(button,.btn){min-height:44px}
+ .breadcrumb-nav{flex-wrap:wrap;row-gap:.15rem}
+ footer{padding-bottom:5.5rem}
+}
+@media(min-width:769px){
+ :where(p,li){line-height:1.88}
+ .content-text{font-size:1.05rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
