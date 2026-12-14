@@ -123,3 +123,23 @@ main img{border-radius:4px}
  #navbar .lang-switch{padding:7px 8px!important;font-size:12px!important}
  #navbar .nav-cta{padding:9px 10px!important;font-size:13px!important;letter-spacing:.08em!important}
 }
+ #navbar .logo-text{font-size:14px!important;letter-spacing:.1em!important}
+ #navbar .nav-toggle{width:38px!important;min-width:38px!important;flex-basis:38px!important}
+ #navbar .lang-switch{padding:7px 8px!important;font-size:12px!important}
+ #navbar .nav-cta{padding:9px 10px!important;font-size:13px!important;letter-spacing:.08em!important}
+}
+
+/* 全站頂欄logo字體顏色統一 20261214g：照截圖黑底金字、白漢堡、金框EN、金底預約諮詢黑字，全部頁一致 */
+#navbar{background:#0a0908!important;color:#f3d27a!important}
+#navbar .logo,#navbar .logo-text,#navbar .logo *{color:#f3d27a!important;font-family:'Noto Serif TC','Songti TC',serif!important}
+#navbar .logo-en{color:#ffe9a8!important}
+#navbar .logo img{border-color:rgba(212,175,55,.7)!important;background:#111!important}
+#navbar .nav-links a{color:#e8dfc8!important;background:transparent!important}
+#navbar .nav-links a:hover,#navbar .nav-links a.active{color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#b98a1e)!important}
+#navbar .nav-toggle span,#navbar .nav-toggle span::before,#navbar .nav-toggle span::after,#navbar .hm-btn span{background:#fff!important}
+#navbar .lang-switch{color:#f3d27a!important;border-color:rgba(212,175,55,.8)!important;background:transparent!important}
+#navbar .lang-switch:hover{color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#b98a1e)!important}
+#navbar .nav-cta{color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#c9a227)!important;border-color:#ffe9a8!important}
+.sidebar,.mobile-menu,.nav-sidebar{background:#0a0908!important}
+.sidebar a,.mobile-menu a,.nav-sidebar a{color:#e8dfc8!important}
+.sidebar a:hover,.mobile-menu a:hover,.nav-sidebar a:hover{color:#f3d27a!important}
