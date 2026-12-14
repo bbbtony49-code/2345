@@ -71,3 +71,21 @@ ready(function(){
  ov.addEventListener('click',close);
  side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,100)})});
 })})();
+
+/* 20261214m hamburger single-bind + site interlink: new pages had inline onclick AND main.js both toggling (double toggle = never opens). Clone toggle to strip old handlers, bind once; ensure sidebar exists and links all main+new pages. */
+;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
+ var nav=document.getElementById('navbar'); if(!nav)return;
+ var tog=nav.querySelector('.nav-toggle,.hm-btn'); if(!tog)return;
+ var fresh=tog.cloneNode(true); fresh.removeAttribute('onclick'); tog.parentNode.replaceChild(fresh,tog); tog=fresh;
+ var side=document.querySelector('.sidebar-nav,.hm-nav');
+ var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
+ var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+ if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
+ if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
+ var have={}; side.querySelectorAll('a').forEach(function(a){have[a.getAttribute('href')]=1;have[a.pathname]=1});
+ links.forEach(function(x){if(!have[x[0]]&&!have[x[0].replace(/^\//,'')]){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)}});
+ function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
+ tog.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var open=side.classList.toggle('active');ov.classList.toggle('active',open);tog.classList.toggle('active',open);tog.setAttribute('aria-expanded',String(open))});
+ ov.addEventListener('click',close);
+ side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,100)})});
+})})();
