@@ -42,3 +42,7 @@ main img{border-radius:4px}
 .floating-cta{right:8px!important}
 @media(max-width:768px){.floating-cta{right:6px!important}}
 @media(max-width:1024px){#navbar{padding-right:72px}}
+
+/* lux-verify 20261214b：分頁方形金框，手機一眼可見已統一 */
+#navbar .nav-links a{border:1px solid rgba(212,175,55,.28)}
+#navbar{border-bottom:2px solid var(--lux-gold)}
