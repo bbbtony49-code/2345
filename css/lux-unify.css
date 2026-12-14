@@ -188,3 +188,10 @@ main img{border-radius:4px}
  #navbar .lang-switch{padding:6px 7px!important}
  #navbar .nav-cta{padding:8px 9px!important;font-size:12px!important;letter-spacing:.05em!important}
 }
+
+/* 20261214j schedule header site-wide */
+.sidebar-nav{z-index:1002!important}
+.sidebar-overlay{z-index:1001!important}
+#navbar .nav-toggle.active span,#navbar .hm-btn.active span{background:transparent!important}
+#navbar .nav-toggle.active span::before,#navbar .hm-btn.active span::before{top:0!important;transform:rotate(45deg)!important}
+#navbar .nav-toggle.active span::after,#navbar .hm-btn.active span::after{top:0!important;transform:rotate(-45deg)!important}

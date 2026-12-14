@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 
-;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214i';document.head.appendChild(l)}})();
+;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214j';document.head.appendChild(l)}})();
 ;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
  var nav=document.getElementById('navbar');
  if(!nav){nav=document.createElement('nav');nav.id='navbar';nav.innerHTML='<a href="/" class="logo"><img src="/assets/images/logo-256.webp" width="42" height="42" alt="舒苑飲食文化"><span class="logo-text">舒苑飲食文化<span class="logo-en">｜Luxury Private Chef</span></span></a><div class="nav-links"><a href="/">首頁</a><a href="/private-chef.html">到府私廚</a><a href="/services.html">服務項目</a><a href="/chef.html">主廚介紹</a><a href="/portfolio.html">服務實例</a><a href="/menu.html">菜單方案</a><a href="/ingredients.html">嚴選食材</a><a href="/areas.html">服務地區</a><a href="/faq.html">Q&A</a></div><a href="/en/" class="lang-switch">EN</a><a href="/contact.html" class="nav-cta">預約諮詢</a>';document.body.insertBefore(nav,document.body.firstChild);document.body.style.paddingTop='72px';return}
@@ -52,4 +52,22 @@ document.addEventListener("DOMContentLoaded",function(){
  var cta=nav.querySelector('.nav-cta');
  if(!cta){cta=document.createElement('a');cta.href='/contact.html';cta.className='nav-cta';cta.textContent='預約諮詢'}
  [logo,links,tog,lang,cta].forEach(function(el){if(el)nav.appendChild(el)});
+})})();
+
+/* 20261214j-sidebar: schedule header hamburger site-wide */
+;(function(){var hadSidebar=!!document.querySelector('.sidebar-nav');
+function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}
+ready(function(){
+ var nav=document.getElementById('navbar'); if(!nav)return;
+ var tog=nav.querySelector('.nav-toggle,.hm-btn'); if(!tog)return;
+ if(hadSidebar)return; /* old pages: original handler binds */
+ var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+ var side=document.createElement('div');side.className='sidebar-nav';
+ side.innerHTML=links.map(function(x){return '<a href="'+x[0]+'">'+x[1]+'</a>'}).join('');
+ var ov=document.createElement('div');ov.className='sidebar-overlay';
+ document.body.appendChild(ov);document.body.appendChild(side);
+ function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
+ tog.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var open=side.classList.toggle('active');ov.classList.toggle('active',open);tog.classList.toggle('active',open);tog.setAttribute('aria-expanded',String(open))});
+ ov.addEventListener('click',close);
+ side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,100)})});
 })})();
