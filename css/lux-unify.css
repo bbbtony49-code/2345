@@ -132,3 +132,22 @@ main img{border-radius:4px}
 .sidebar,.mobile-menu,.nav-sidebar{background:#0a0908!important}
 .sidebar a,.mobile-menu a,.nav-sidebar a{color:#e8dfc8!important}
 .sidebar a:hover,.mobile-menu a:hover,.nav-sidebar a:hover{color:#f3d27a!important}
+
+/* 手機頂欄EN顯示 20261214h：縮小間距，logo+舒苑飲食文化+漢堡+EN+預約諮詢全顯示不溢出 */
+@media(max-width:1024px){
+ #navbar{gap:5px!important;padding:8px 10px!important;overflow:visible!important}
+ #navbar .logo{gap:6px!important;margin-right:0!important;min-width:0!important}
+ #navbar .logo img{width:36px!important;height:36px!important}
+ #navbar .logo-text{font-size:14px!important;letter-spacing:.06em!important}
+ #navbar .nav-toggle,#navbar .hm-btn{width:34px!important;min-width:34px!important;flex:0 0 34px!important;margin-left:auto!important}
+ #navbar .lang-switch{display:inline-flex!important;flex:0 0 auto!important;padding:6px 7px!important;font-size:12px!important;letter-spacing:.08em!important}
+ #navbar .nav-cta{padding:8px 9px!important;font-size:13px!important;letter-spacing:.05em!important}
+}
+@media(max-width:380px){
+ #navbar{gap:4px!important;padding:8px!important}
+ #navbar .logo img{width:32px!important;height:32px!important}
+ #navbar .logo-text{font-size:13px!important;letter-spacing:.03em!important}
+ #navbar .nav-toggle,#navbar .hm-btn{width:30px!important;min-width:30px!important;flex-basis:30px!important}
+ #navbar .lang-switch{padding:5px 6px!important}
+ #navbar .nav-cta{padding:7px 8px!important;font-size:12px!important}
+}
