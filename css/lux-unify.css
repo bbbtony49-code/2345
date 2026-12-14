@@ -59,3 +59,14 @@ main img{border-radius:4px}
 .hm-btn.active span::after,#navbar .nav-toggle.active span::after{top:0!important;transform:translate(-50%,-50%) rotate(-45deg)!important}
 @media(max-width:1024px){#navbar{padding:10px 16px!important}.hm-btn,#navbar .nav-toggle{display:block!important}}
 @media(min-width:1025px){.hm-btn,#navbar .nav-toggle{display:none!important}}
+/* 全站頂欄統一 20261214d：左 logo+舒苑飲食文化、右上預約諮詢金色四方 */
+#navbar{justify-content:flex-start!important}
+#navbar .logo{order:1;margin-right:auto}
+#navbar .nav-links{order:2;margin-left:auto!important}
+#navbar .lang-switch{order:3}
+#navbar .nav-cta{order:4;margin-left:10px!important;flex-shrink:0}
+#navbar .nav-toggle,.hm-btn{order:5}
+#navbar .logo img{width:42px!important;height:42px!important}
+#navbar .logo-text{color:#f3d27a!important;font-weight:700}
+@media(max-width:1024px){#navbar .nav-links,#navbar .lang-switch{display:none!important}#navbar .nav-cta{margin-left:auto!important;padding:9px 14px!important}}
+@media(max-width:400px){#navbar .logo-text{font-size:14px!important;letter-spacing:.1em!important}#navbar .nav-cta{font-size:12px!important;padding:8px 10px!important}}
