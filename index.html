@@ -15,6 +15,8 @@
     <link rel="alternate" hreflang="zh-TW" href="https://shuyuan-chef.com/">
     <link rel="alternate" hreflang="en" href="https://shuyuan-chef.com/en/">
     <link rel="alternate" hreflang="x-default" href="https://shuyuan-chef.com/">
+    <link rel="preload" as="style" href="css/lux-unify.css?v=20261215svc">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/noto-serif-tc-sub.woff2" crossorigin>
     <link rel="preload" as="image" href="/assets/images/banquet-scene-24-w480.svg" imagesrcset="/assets/images/banquet-scene-24-w480.svg 480w, /assets/images/banquet-scene-24-w800.svg 800w, /assets/images/banquet-scene-24.svg 960w" imagesizes="100vw" fetchpriority="high">
     <meta name="google-site-verification" content="OhBO6Pw8wZhU6oc5mpUyr9MLjQ5-hGGI_3zKJvUo5UQ" />
     <meta property="og:type" content="website">
@@ -659,7 +661,7 @@ function gtag_report_conversion_line(url) {
             var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             if (!entrance || fromSearch || reduce || sessionStorage.getItem('shuyuan_entered') === '1') {
                 if (entrance) entrance.remove();
-                startFireflies();
+                (window.requestIdleCallback?requestIdleCallback(startFireflies,{timeout:1500}):setTimeout(startFireflies,600));
                 return;
             }
 
@@ -685,7 +687,7 @@ function gtag_report_conversion_line(url) {
             // 自動播放序列：短暫停留欣賞後，帷幕自動展開進入首頁，同步啟動螢火蟲
             setTimeout(function () {
                 entrance.classList.add('leaving');
-                startFireflies();
+                (window.requestIdleCallback?requestIdleCallback(startFireflies,{timeout:1500}):setTimeout(startFireflies,600));
             }, 1500);
 
             setTimeout(function () {
@@ -1348,7 +1350,7 @@ function gtag_report_conversion_line(url) {
     
 <section id="semrush-p0-20261213" class="content-block"><h2>舒苑飲食文化重點摘要</h2><p>私廚王子林東立主廚統籌舒苑飲食文化，提供到府私廚、私廚外燴、企業餐宴與董事長宴請，服務台北、新北、桃園、新竹、苗栗、台中、宜蘭、高雄共8縣市。累積1,000+場高端餐宴，價格以活動總價計、不換算每人，公開低消NT$38,000起、訂金50%，依照需求規劃報價。</p><p><a href="/private-chef.html">主廚到府私廚</a>｜<a href="/pricing-private-chef.html">私廚價格</a>｜<a href="/blog/taipei-private-chef-guide.html">私廚推薦</a></p></section><section aria-label="推薦指南" style="max-width:1100px;margin:0 auto;padding:2rem 1.25rem"><h2>推薦指南</h2><ul><li><a href="private-chef-recommendation-guide.html">私廚外燴推薦・台北私廚推薦指南</a></li></ul></section></main>
 <!-- internal-links-20261213 --><section aria-label="相關服務與指南" style="max-width:1100px;margin:0 auto;padding:2rem 1.25rem"><h2>相關服務與指南</h2><ul><li><a href="corporate-catering-tailend.html">尾牙外燴現場製作</a></li><li><a href="menu-banquet.html">辦桌菜單範例與價格</a></li><li><a href="blog/what-is-private-chef.html">什麼是私廚？到府料理完整說明</a></li><li><a href="private-chef-miaoli.html">苗栗到府私廚</a></li><li><a href="private-chef-yilan.html">宜蘭到府私廚</a></li><li><a href="private-chef-kaohsiung.html">高雄到府私廚</a></li><li><a href="private-chef-hsinchu.html">新竹到府私廚</a></li><li><a href="private-chef-taoyuan.html">桃園到府私廚</a></li></ul></section>
-<section style="max-width:920px;margin:0 auto;padding:2rem 1.25rem;line-height:1.9"><h2>到府私廚・私廚外燴熱門需求</h2><p>請廚師到家、除夕圍爐、尾牙春酒、中秋烤肉、母親節家宴、入厝辦桌與長輩壽宴，舒苑主廚團隊到府現做，低消NT$38,000起、訂金50%、24小時回覆，依照需求規劃報價。</p><p><a href="hire-chef-at-home.html">請廚師到家</a>｜<a href="lunar-new-year-reunion-private-chef.html">除夕圍爐私廚到府</a>｜<a href="year-end-party-catering-taipei.html">尾牙外燴台北</a>｜<a href="spring-wine-party-catering.html">春酒外燴</a>｜<a href="mid-autumn-bbq-catering.html">中秋烤肉外燴</a>｜<a href="mothers-day-private-chef.html">母親節私廚</a>｜<a href="housewarming-banquet-catering.html">入厝辦桌外燴</a>｜<a href="longevity-birthday-banquet.html">壽宴辦桌</a>｜<a href="private-chef-taipei.html">台北到府私廚</a>｜<a href="corporate-catering.html">企業精品外燴</a>｜<a href="vip-banquet.html">VIP董事長餐宴</a>｜<a href="family-banquet.html">到府豪宅家宴</a>｜<a href="buffet-catering-taipei.html">Buffet外燴</a>｜<a href="wedding-catering-taipei.html">婚禮外燴</a></p></section><footer>
+<section style="max-width:920px;margin:0 auto;padding:2rem 1.25rem;line-height:1.9"><h2>到府私廚・私廚外燴熱門需求</h2><p>請廚師到家、除夕圍爐、尾牙春酒、中秋烤肉、母親節家宴、入厝辦桌與長輩壽宴，舒苑主廚團隊到府現做，低消NT$38,000起、訂金50%、24小時回覆，依照需求規劃報價。</p><p><a href="hire-chef-at-home.html">請廚師到家</a>｜<a href="lunar-new-year-reunion-private-chef.html">除夕圍爐私廚到府</a>｜<a href="year-end-party-catering-taipei.html">尾牙外燴台北</a>｜<a href="spring-wine-party-catering.html">春酒外燴</a>｜<a href="mid-autumn-bbq-catering.html">中秋烤肉外燴</a>｜<a href="mothers-day-private-chef.html">母親節私廚</a>｜<a href="housewarming-banquet-catering.html">入厝辦桌外燴</a>｜<a href="longevity-birthday-banquet.html">壽宴辦桌</a>｜<a href="private-chef-taipei.html">台北到府私廚</a>｜<a href="corporate-catering.html">企業精品外燴</a>｜<a href="vip-banquet.html">VIP董事長餐宴</a>｜<a href="family-banquet.html">到府豪宅家宴</a>｜<a href="buffet-catering-taipei.html">Buffet外燴</a>｜<a href="wedding-catering-taipei.html">婚禮外燴</a>｜<a href="christmas-catering-taipei.html">聖誕節外燴</a>｜<a href="new-year-eve-private-chef.html">跨年餐宴私廚</a>｜<a href="fathers-day-private-chef.html">父親節私廚到府</a>｜<a href="valentines-private-chef.html">情人節私廚</a>｜<a href="teppanyaki-private-chef-taipei.html">鐵板燒到府私廚</a>｜<a href="hotpot-private-chef.html">火鍋到府私廚</a>｜<a href="bbq-catering-taipei.html">烤肉外燴台北</a>｜<a href="wine-tasting-banquet.html">品酒會餐宴</a>｜<a href="opening-event-catering.html">開幕活動外燴</a>｜<a href="baby-zhuazhou-catering.html">抓周外燴</a>｜<a href="proposal-private-chef.html">求婚私廚餐宴</a>｜<a href="chinese-official-cuisine-private-chef.html">中式官府菜私廚</a></p></section><footer>
     <div class="footer-top">
         <div class="footer-brand">
             <span class="logo">舒苑飲食文化｜Luxury Private Chef</span>
