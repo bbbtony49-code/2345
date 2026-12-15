@@ -17,7 +17,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
 })();
 
 /* 2026-12-14 全站統一右下角：電話/LINE 下方補查看檔期（原本方形金色樣式） */
-/* 20261215 dedupe3 全站強去重：合併多個 floating-cta、移除區外任何 fixed/浮動查看檔期、區內只留一顆；load 後再掃一次防晚注入 */
+/* 20261215 dedupe4 全站強去重：合併多個 floating-cta、移除區外任何 fixed/浮動查看檔期、區內只留一顆；load 後再掃一次防晚注入 */
 (function(){
   function isSched(x){return (x.getAttribute("href")||"").indexOf("schedule.html")>-1||x.textContent.replace(/\s/g,"").indexOf("查看檔期")>-1;}
   function dedupe(){
@@ -26,7 +26,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
     for(var i=1;i<ctas.length;i++){while(ctas[i].firstChild)cta.appendChild(ctas[i].firstChild);ctas[i].remove();}
     [].forEach.call(document.querySelectorAll("a"),function(x){
       if(cta.contains(x)||!isSched(x))return;
-      var pos="";try{pos=getComputedStyle(x).position;}catch(e){}
+      var pos="",el=x;try{while(el&&el!==document.body){if(getComputedStyle(el).position==="fixed"){pos="fixed";break;}el=el.parentElement;}}catch(e){}
       if(pos==="fixed"||x.classList.contains("schedule-btn")||x.classList.contains("floating-btn"))x.remove();
     });
     var sched=[].filter.call(cta.querySelectorAll("a"),isSched);
