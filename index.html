@@ -904,12 +904,23 @@ function gtag_report_conversion_line(url) {
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>看得出主廚非常的用心且專業，擺盤菜色好美，精緻好美味。</p><h3 style="margin-top:1rem;font-size:.95rem;">郭芋纓</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>可以針對需求和喜愛的食材客製化菜單，無論是擺盤和口味皆很精緻美味，現場的賓客都非常滿意，真的是面子十足。</p><h3 style="margin-top:1rem;font-size:.95rem;">Cathy Lin</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>食材新鮮，口味新穎，擺盤吸睛！！</p><h3 style="margin-top:1rem;font-size:.95rem;">Pin-Fang Wang</h3></div>
+    </div>
+    <div id="more-reviews" class="grid-3" style="max-width:1200px;margin:2rem auto 0;padding:0 1.5rem;display:none;">
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>帥氣主廚準備如藝術品般餐點，色香味俱全且賞心悅目！</p><h3 style="margin-top:1rem;font-size:.95rem;">Tracy Yen</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>客製化獨家料理、創意十足、秀色可餐，光看就垂涎三尺，超級推薦。</p><h3 style="margin-top:1rem;font-size:.95rem;">Irene Hsu</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>寶寶的周歲宴，請了這麼好的私廚，真是太有面子啦，味道很好，也會依需求客製化菜單，完美。</p><h3 style="margin-top:1rem;font-size:.95rem;">杜瑩</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>主廚特製料理，充滿創意、美味、視覺享受及兼顧營養，大力推薦。</p><h3 style="margin-top:1rem;font-size:.95rem;">尤尤</h3></div>
         <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>真的是很棒。東西超好吃。</p><h3 style="margin-top:1rem;font-size:.95rem;">Fannie Y</h3></div>
-    <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>好吃口味食材都很美味</p><h3 style="margin-top:1rem;font-size:.95rem;">Yun-Han Lien (Mavis)</h3></div><div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>私廚料理 美味實在 很用力 很喜歡❤️</p><h3 style="margin-top:1rem;font-size:.95rem;">湘</h3></div><div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>廚師手藝太厲害了，每一道都好吃到不行！美味、精緻又有質感，真的是一場超優質的味蕾享受✨</p><h3 style="margin-top:1rem;font-size:.95rem;">羅伊ROY</h3></div></div>
+        <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>好吃口味食材都很美味</p><h3 style="margin-top:1rem;font-size:.95rem;">Yun-Han Lien (Mavis)</h3></div>
+        <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>私廚料理 美味實在 很用力 很喜歡❤️</p><h3 style="margin-top:1rem;font-size:.95rem;">湘</h3></div>
+        <div class="card"><p style="color:var(--gold);letter-spacing:2px;margin-bottom:.5rem;">★★★★★</p><p>廚師手藝太厲害了，每一道都好吃到不行！美味、精緻又有質感，真的是一場超優質的味蕾享受✨</p><h3 style="margin-top:1rem;font-size:.95rem;">羅伊ROY</h3></div>
+    </div>
+    <div style="text-align:center;margin-top:2rem;padding:0 1.5rem;">
+        <button type="button" id="toggle-reviews" aria-expanded="false" aria-controls="more-reviews" style="background:#0a0908;color:#f3d27a;border:1px solid #c9a227;border-radius:2px;padding:.7rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;">展開其餘 8 則評論</button>
+    </div>
+    <script>
+    (function(){var b=document.getElementById('toggle-reviews'),m=document.getElementById('more-reviews');if(!b||!m)return;b.addEventListener('click',function(){var open=m.style.display!=='none';m.style.display=open?'none':'grid';b.setAttribute('aria-expanded',String(!open));b.textContent=open?'展開其餘 8 則評論':'收合評論';});})();
+    </script>
 </section>
 
 <section class="map-section">
