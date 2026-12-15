@@ -150,10 +150,10 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
    var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','大師級師資團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
    if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
    if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
-   /* 20261215 navsync: desktop top tabs and mobile hamburger rebuilt from the SAME list */
+   /* 20261215 navsync2 desktop-more-visible: desktop top tabs and mobile hamburger rebuilt from the SAME list */
    side.innerHTML='';
    links.forEach(function(x){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)});
-   var primary=[0,1,2,3,5,6,7,8,9],more=[4,10,11,12,13,14,15,16,17];
+   var primary=[0,1,2,3,5,6,9],more=[4,7,8,10,11,12,13,14,15,16,17];
    var dl=nav.querySelector('.nav-links');
    if(!dl){dl=document.createElement('div');dl.className='nav-links';nav.appendChild(dl)}
    dl.innerHTML='';
@@ -165,7 +165,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
    wrap.appendChild(btn);wrap.appendChild(drop);dl.appendChild(wrap);
    if(!document.getElementById('navsync-20261215')){
      var ns=document.createElement('style');ns.id='navsync-20261215';
-     ns.textContent='.nav-more{position:relative;display:inline-flex}.nav-more-btn{background:none;border:0;color:#e8dfc8;font-size:13px;padding:9px 10px;cursor:pointer;white-space:nowrap;font-family:inherit}.nav-more-drop{display:none;position:absolute;top:100%;right:0;min-width:190px;background:#0d0b09;border:1px solid rgba(212,175,55,.45);padding:6px 0;z-index:10004}.nav-more:hover .nav-more-drop,.nav-more.open .nav-more-drop{display:block}.nav-more-drop a{display:block!important;padding:10px 18px!important;font-size:14px!important}.nav-more-drop a:hover{background:rgba(212,175,55,.12)}';
+     ns.textContent='#navbar .nav-links{flex:0 1 auto!important;min-width:0!important}#navbar .nav-more{position:relative!important;display:inline-flex!important;flex:0 0 auto!important}#navbar .nav-more-btn{display:inline-flex!important;visibility:visible!important;opacity:1!important;background:rgba(212,175,55,.14)!important;border:1px solid rgba(212,175,55,.65)!important;border-radius:2px!important;color:#f3d27a!important;font-size:13px!important;font-weight:700!important;letter-spacing:.08em!important;padding:8px 11px!important;cursor:pointer!important;white-space:nowrap!important;font-family:inherit!important}#navbar .nav-more-drop{display:none!important;position:absolute!important;top:calc(100% + 8px)!important;right:0!important;min-width:200px!important;background:#0d0b09!important;border:1px solid rgba(212,175,55,.55)!important;padding:6px 0!important;z-index:10005!important;box-shadow:0 18px 40px rgba(0,0,0,.55)!important}#navbar .nav-more:hover .nav-more-drop,#navbar .nav-more.open .nav-more-drop{display:block!important}#navbar .nav-more-drop a{display:block!important;padding:10px 18px!important;font-size:14px!important;color:#f3ead2!important}#navbar .nav-more-drop a:hover{background:rgba(212,175,55,.14)!important;color:#f3d27a!important}@media(max-width:1024px){#navbar .nav-links{display:none!important}}';
      document.head.appendChild(ns);
    }
    btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var o=wrap.classList.toggle('open');btn.setAttribute('aria-expanded',String(o))});
