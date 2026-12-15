@@ -60,43 +60,28 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  [logo,links,tog,lang,cta].forEach(function(el){if(el)nav.appendChild(el)});
 })})();
 
-/* 20261215 LINE prefill detailed sitewide: source page + inquiry fields */
+/* 20261215 LINE prefill concise: name/phone/date/guests/form/budget */
 (function(){
   function buildUrl(){
-    var title=(document.title||'舒苑飲食文化').trim();
-    var src=location.origin+location.pathname;
     var msg=[
-      '您好，我想詢問舒苑到府私廚／私廚外燴，請協助確認檔期與報價。',
-      '',
-      '【來源頁面】'+title,
-      '【來源網址】'+src,
-      '',
-      '我先填以下資料，方便您快速評估：',
-      '1. 用餐日期：',
-      '2. 用餐時間：中午 12:00／晚餐 18:00／其他：',
-      '3. 地點（縣市／行政區）：',
-      '4. 人數（大人／小孩）：',
-      '5. 宴客形式（家庭聚餐／董事長餐宴／建設公司VIP／品牌活動／企業外燴／生日餐宴／寶寶抓周／尾牙／春酒／節慶／聖誕聚餐／中秋烤肉／其他）：',
-      '6. 餐飲形式（中式套餐／西式套餐／中式桌菜／日式料理／Buffet自助餐／烤肉外燴／火鍋私廚／鐵板燒私廚／精緻下午茶／還不確定）：',
-      '7. 預算範圍（總預算或每位）：',
-      '8. 飲食禁忌／特殊需求（素食、不吃牛、過敏等）：',
-      '9. 廚房與場地狀況（有無廚房／電梯／停車／進場時間）：',
-      '10. 姓名：',
-      '11. 電話：',
-      '',
-      '謝謝。'
+      '您好，我想詢問到府私廚／外燴（來源：'+location.pathname+'）',
+      '姓名：',
+      '電話：',
+      '日期：',
+      '人數：',
+      '餐宴形式：',
+      '預算：'
     ].join('\n');
     return 'https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);
   }
   function apply(){
     var url=buildUrl();
     document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){
-      if(a.dataset.linePrefill==='20261215')return;
-      a.dataset.linePrefill='20261215';
+      if(a.dataset.linePrefill==='20261215short')return;
+      a.dataset.linePrefill='20261215short';
       var hadOnclick=a.hasAttribute('onclick');
       if(hadOnclick)a.removeAttribute('onclick');
       a.href=url;
-      a.setAttribute('aria-label',a.getAttribute('aria-label')||'加入 LINE 諮詢（預填詢問）');
       if(hadOnclick){
         a.addEventListener('click',function(e){
           if(typeof window.gtag_report_conversion_line==='function'){
