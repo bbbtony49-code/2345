@@ -109,6 +109,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}
  ready(function(){
   try{
+/*20261215 herofix*/if(!document.getElementById('herofix-20261215')){var hf=document.createElement('style');hf.id='herofix-20261215';hf.textContent='.page-hero{height:auto!important;min-height:340px!important;padding:3rem 0!important}.page-hero-content{padding-top:1rem!important;padding-bottom:1rem!important}@media(max-width:768px){.page-hero{min-height:0!important;padding:2.2rem 0!important}.page-hero-content h1{font-size:1.9rem!important;line-height:1.35!important}}';document.head.appendChild(hf)}
 /* 20261215 navstatic2: static labels are source of truth; mobile hero never under fixed header */
    if(!document.getElementById('navstatic2-20261215')){var hs=document.createElement('style');hs.id='navstatic2-20261215';hs.textContent='@media(max-width:1024px){body{padding-top:78px!important}.page-hero-content{padding-top:28px!important}.breadcrumb-nav{margin-top:0!important}}@media(min-width:1025px) and (max-width:1320px){#navbar{gap:4px!important;padding:9px 8px!important}#navbar .logo-text{font-size:13px!important}#navbar .nav-links a{font-size:12px!important;padding:8px 5px!important}#navbar .nav-more-btn{font-size:12px!important;padding:7px 8px!important}}';document.head.appendChild(hs)}
    if(!document.getElementById('navfix-20261215')){

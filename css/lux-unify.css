@@ -218,3 +218,5 @@ main img{border-radius:4px}
 .card h3{font-family:'Noto Serif TC',serif!important;letter-spacing:.05em!important;color:#f3d27a!important}
 
 /*20261215 navstatic2 mobile header clearance*/@media(max-width:1024px){body{padding-top:78px!important}.page-hero-content{padding-top:28px!important}.breadcrumb-nav{margin-top:0!important}}
+
+/*20261215 herofix: hero grows with content, never clips title*/.page-hero{height:auto!important;min-height:340px!important;padding:3rem 0!important}.page-hero-content{padding-top:1rem!important;padding-bottom:1rem!important}@media(max-width:768px){.page-hero{min-height:0!important;padding:2.2rem 0!important}.page-hero-content h1{font-size:1.9rem!important;line-height:1.35!important}}
