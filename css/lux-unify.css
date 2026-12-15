@@ -216,3 +216,5 @@ main img{border-radius:4px}
 .service-overlay p{font-size:.86rem!important;line-height:1.65!important;letter-spacing:.03em!important;color:#fff!important;text-shadow:0 1px 10px rgba(0,0,0,.9)!important}
 .service-overlay{background:linear-gradient(to top,rgba(0,0,0,.88),rgba(0,0,0,.25) 65%,transparent)!important;padding:1rem!important}
 .card h3{font-family:'Noto Serif TC',serif!important;letter-spacing:.05em!important;color:#f3d27a!important}
+
+/*20261215 navstatic2 mobile header clearance*/@media(max-width:1024px){body{padding-top:78px!important}.page-hero-content{padding-top:28px!important}.breadcrumb-nav{margin-top:0!important}}
