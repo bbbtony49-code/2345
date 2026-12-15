@@ -60,25 +60,33 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  [logo,links,tog,lang,cta].forEach(function(el){if(el)nav.appendChild(el)});
 })})();
 
-/* 20261215 LINE prefill concise: name/phone/date/guests/form/budget */
+/* 20261215 LINE prefill concise v2: Chinese source name + dining time + dietary restrictions */
 (function(){
+  function sourceName(){
+    var map={'/':'首頁','/index.html':'首頁','/private-chef.html':'到府私廚','/services.html':'服務項目','/chef.html':'主廚介紹','/chef-team.html':'大師級師資團隊','/portfolio.html':'服務實例','/menu.html':'菜單方案','/ingredients.html':'嚴選食材','/areas.html':'服務地區','/faq.html':'常見問題','/schedule.html':'預約檔期','/budget-planning.html':'預算規劃','/kitchen-venue-check.html':'廚房場地','/corporate-compliance.html':'企業合規','/seasonal-table.html':'季節餐桌','/private-yacht-chef.html':'私人遊艇私廚','/private-jet-catering.html':'私人飛機餐','/business-aviation-private-chef.html':'商務航空私廚','/contact.html':'預約諮詢','/corporate-catering.html':'企業精品外燴','/vip-banquet.html':'VIP董事長餐宴','/family-banquet.html':'到府豪宅家宴','/event-integration.html':'宴會一條龍整合服務','/private-chef-taipei.html':'台北到府私廚','/private-chef-taichung.html':'台中到府私廚','/private-chef-taoyuan.html':'桃園到府私廚','/private-chef-kaohsiung.html':'高雄到府私廚'};
+    if(map[location.pathname])return map[location.pathname];
+    var t=(document.title||'').split(/[｜|]/)[0].trim();
+    return t||'官網';
+  }
   function buildUrl(){
     var msg=[
-      '您好，我想詢問到府私廚／外燴（來源：'+location.pathname+'）',
+      '您好，我想詢問到府私廚／外燴（來源：'+sourceName()+'）',
       '姓名：',
       '電話：',
       '日期：',
+      '用餐時間：',
       '人數：',
       '餐宴形式：',
-      '預算：'
+      '預算：',
+      '飲食禁忌：'
     ].join('\n');
     return 'https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);
   }
   function apply(){
     var url=buildUrl();
     document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){
-      if(a.dataset.linePrefill==='20261215short')return;
-      a.dataset.linePrefill='20261215short';
+      if(a.dataset.linePrefill==='20261215short2')return;
+      a.dataset.linePrefill='20261215short2';
       var hadOnclick=a.hasAttribute('onclick');
       if(hadOnclick)a.removeAttribute('onclick');
       a.href=url;
