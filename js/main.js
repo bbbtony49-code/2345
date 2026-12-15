@@ -1,4 +1,4 @@
-window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(window.scrollY>50?e.classList.add("scrolled"):e.classList.remove("scrolled"))}),document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){const t=this.getAttribute("href");if("#"===t||""===t)return;const o=document.querySelector(t);o&&(e.preventDefault(),o.scrollIntoView({behavior:"smooth",block:"start"}))})});const faqItems=document.querySelectorAll(".faq-item");if(faqItems.forEach(e=>{e.addEventListener("toggle",function(){this.open})}),"loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.dataset.src&&(e.src=e.dataset.src)})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js",document.body.appendChild(e)}const revealElements=document.querySelectorAll(".reveal");if(revealElements.length>0){const e=new IntersectionObserver(t=>{t.forEach(t=>{t.isIntersecting&&(t.target.classList.add("active"),e.unobserve(t.target))})},{threshold:.1,rootMargin:"0px 0px -50px 0px"});revealElements.forEach(t=>e.observe(t))}function debounce(e,t){let o;return function(...r){clearTimeout(o),o=setTimeout(()=>{clearTimeout(o),e(...r)},t)}}console.log("%c舒苑飲食文化 | Luxury Private Chef","color: #C9A227; font-size: 20px; font-weight: bold;"),console.log("%cWebsite by Professional Development Team","color: #888; font-size: 12px;"),window.addEventListener("scroll",debounce(()=>{},100)),document.querySelectorAll('a[href^="http"]').forEach(e=>{e.href.includes(window.location.hostname)||(e.setAttribute("target","_blank"),e.setAttribute("rel","noopener noreferrer"))});const floatingBtns=document.querySelectorAll(".floating-btn");floatingBtns.forEach(e=>{e.getAttribute("href").includes("tel:")?e.setAttribute("aria-label","致電預約"):(e.getAttribute("href").includes("line.me")||e.getAttribute("href").includes("lin.ee"))&&e.setAttribute("aria-label","LINE 諮詢")});const serviceCards=document.querySelectorAll(".service-card");serviceCards.forEach(e=>{e.addEventListener("mouseenter",function(){this.style.zIndex="10"}),e.addEventListener("mouseleave",function(){this.style.zIndex="1"})});const counters=document.querySelectorAll(".counter");if(counters.length>0){const e=new IntersectionObserver(t=>{t.forEach(t=>{if(t.isIntersecting){const o=t.target,r=parseInt(o.getAttribute("data-target"),10),s=o.getAttribute("data-suffix")||"",n=r/(1800/16);let c=0;const l=()=>{c+=n,c<r?(o.textContent=Math.ceil(c)+s,requestAnimationFrame(l)):o.textContent=r+s};l(),e.unobserve(o)}})},{threshold:.5});counters.forEach(t=>e.observe(t))}document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector(".sidebar-overlay"),t=document.querySelector(".sidebar-nav"),o=document.querySelector(".nav-toggle");console.log("🔍 側邊菜單初始化檢查："),console.log("✓ navToggle:",o?"✅ 找到":"❌ 未找到"),console.log("✓ sidebarNav:",t?"✅ 找到":"❌ 未找到"),console.log("✓ sidebarOverlay:",e?"✅ 找到":"❌ 未找到"),o&&t&&e?(console.log("✅ 所有元素已找到，開始綁定事件..."),o.addEventListener("click",r=>{r.preventDefault(),r.stopPropagation();const s=t.classList.contains("active");console.log("🔄 漢堡菜單點擊 - 當前狀態:",s?"active":"inactive"),t.classList.toggle("active"),e.classList.toggle("active"),o.setAttribute("aria-expanded",String(!s)),o.classList.toggle("active"),console.log("✓ 狀態已切換 - 新狀態:",t.classList.contains("active")?"active":"inactive")}),e.addEventListener("click",r=>{r.preventDefault(),console.log("🖱️  蒙層點擊 - 關閉菜單"),t.classList.remove("active"),e.classList.remove("active"),o.classList.remove("active"),o.setAttribute("aria-expanded","false")}),t.querySelectorAll("a").forEach((r,s)=>{r.addEventListener("click",n=>{console.log(`🔗 菜單項目 #${s+1} 點擊:`,r.href),setTimeout(()=>{t.classList.remove("active"),e.classList.remove("active"),o.classList.remove("active"),o.setAttribute("aria-expanded","false")},100)})}),console.log("✅ 所有事件綁定完成！")):(console.error("❌ 側邊菜單初始化失敗 - 缺少必要元素"),o||console.error("  - navToggle 未找到"),t||console.error("  - sidebarNav 未找到"),e||console.error("  - sidebarOverlay 未找到"))});
+window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(window.scrollY>50?e.classList.add("scrolled"):e.classList.remove("scrolled"))}),document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){const t=this.getAttribute("href");if("#"===t||""===t)return;const o=document.querySelector(t);o&&(e.preventDefault(),o.scrollIntoView({behavior:"smooth",block:"start"}))})});const faqItems=document.querySelectorAll(".faq-item");if(faqItems.forEach(e=>{e.addEventListener("toggle",function(){this.open})}),"loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.dataset.src&&(e.src=e.dataset.src)})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js",document.body.appendChild(e)}const revealElements=document.querySelectorAll(".reveal");if(revealElements.length>0){const e=new IntersectionObserver(t=>{t.forEach(t=>{t.isIntersecting&&(t.target.classList.add("active"),e.unobserve(t.target))})},{threshold:.1,rootMargin:"0px 0px -50px 0px"});revealElements.forEach(t=>e.observe(t))}function debounce(e,t){let o;return function(...r){clearTimeout(o),o=setTimeout(()=>{clearTimeout(o),e(...r)},t)}}console.log("%c舒苑飲食文化 | Luxury Private Chef","color: #C9A227; font-size: 20px; font-weight: bold;"),console.log("%cWebsite by Professional Development Team","color: #888; font-size: 12px;"),window.addEventListener("scroll",debounce(()=>{},100)),document.querySelectorAll('a[href^="http"]').forEach(e=>{e.href.includes(window.location.hostname)||(e.setAttribute("target","_blank"),e.setAttribute("rel","noopener noreferrer"))});const floatingBtns=document.querySelectorAll(".floating-btn");floatingBtns.forEach(e=>{e.getAttribute("href").includes("tel:")?e.setAttribute("aria-label","致電預約"):(e.getAttribute("href").includes("line.me")||e.getAttribute("href").includes("lin.ee"))&&e.setAttribute("aria-label","LINE 諮詢")});const serviceCards=document.querySelectorAll(".service-card");serviceCards.forEach(e=>{e.addEventListener("mouseenter",function(){this.style.zIndex="10"}),e.addEventListener("mouseleave",function(){this.style.zIndex="1"})});const counters=document.querySelectorAll(".counter");if(counters.length>0){const e=new IntersectionObserver(t=>{t.forEach(t=>{if(t.isIntersecting){const o=t.target,r=parseInt(o.getAttribute("data-target"),10),s=o.getAttribute("data-suffix")||"",n=r/(1800/16);let c=0;const l=()=>{c+=n,c<r?(o.textContent=Math.ceil(c)+s,requestAnimationFrame(l)):o.textContent=r+s};l(),e.unobserve(o)}})},{threshold:.5});counters.forEach(t=>e.observe(t))}
 /* Ads landing fix 2026-12-13: dedupe conversion, distinct GA4 events, preserve UTM/gclid, non-blocking CTA */
 (function(){
   var KEYS=['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
@@ -54,42 +54,6 @@ document.addEventListener("DOMContentLoaded",function(){
  [logo,links,tog,lang,cta].forEach(function(el){if(el)nav.appendChild(el)});
 })})();
 
-/* 20261214j-sidebar: schedule header hamburger site-wide */
-;(function(){var hadSidebar=!!document.querySelector('.sidebar-nav');
-function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}
-ready(function(){
- var nav=document.getElementById('navbar'); if(!nav)return;
- var tog=nav.querySelector('.nav-toggle,.hm-btn'); if(!tog)return;
- if(hadSidebar)return; /* old pages: original handler binds */
- var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
- var side=document.createElement('div');side.className='sidebar-nav';
- side.innerHTML=links.map(function(x){return '<a href="'+x[0]+'">'+x[1]+'</a>'}).join('');
- var ov=document.createElement('div');ov.className='sidebar-overlay';
- document.body.appendChild(ov);document.body.appendChild(side);
- function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
- tog.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var open=side.classList.toggle('active');ov.classList.toggle('active',open);tog.classList.toggle('active',open);tog.setAttribute('aria-expanded',String(open))});
- ov.addEventListener('click',close);
- side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,100)})});
-})})();
-
-/* 20261214m hamburger single-bind + site interlink: new pages had inline onclick AND main.js both toggling (double toggle = never opens). Clone toggle to strip old handlers, bind once; ensure sidebar exists and links all main+new pages. */
-;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
- var nav=document.getElementById('navbar'); if(!nav)return;
- var tog=nav.querySelector('.nav-toggle,.hm-btn'); if(!tog)return;
- var fresh=tog.cloneNode(true); fresh.removeAttribute('onclick'); tog.parentNode.replaceChild(fresh,tog); tog=fresh;
- var side=document.querySelector('.sidebar-nav,.hm-nav');
- var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
- var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
- if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
- if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
- var have={}; side.querySelectorAll('a').forEach(function(a){have[a.getAttribute('href')]=1;have[a.pathname]=1});
- links.forEach(function(x){if(!have[x[0]]&&!have[x[0].replace(/^\//,'')]){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)}});
- function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
- tog.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var open=side.classList.toggle('active');ov.classList.toggle('active',open);tog.classList.toggle('active',open);tog.setAttribute('aria-expanded',String(open))});
- ov.addEventListener('click',close);
- side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,100)})});
-})})();
-
 /* 20261215 LINE prefill detailed sitewide: source page + inquiry fields */
 (function(){
   function buildUrl(){
@@ -141,7 +105,7 @@ ready(function(){
   setTimeout(apply,300);setTimeout(apply,1200);
 })();
 
-/* 20261215navfix: mobile hamburger guaranteed visible + single-bind + self-contained styles (does not depend on lux-unify cache) */
+/* 20261215navfix2 single-handler (old original/j/m bindings removed; homepage defer caused late double-bind): mobile hamburger guaranteed visible + single-bind + self-contained styles (does not depend on lux-unify cache) */
 ;(function(){
  function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}
  ready(function(){
@@ -192,7 +156,7 @@ ready(function(){
    function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
    /* capture-phase single handler wins over older double-bind handlers; stopImmediatePropagation prevents double toggle */
    tog.addEventListener('click',function(e){
-     e.preventDefault();e.stopPropagation();
+     e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
      var open=!side.classList.contains('active');
      side.classList.toggle('active',open);ov.classList.toggle('active',open);tog.classList.toggle('active',open);
      tog.setAttribute('aria-expanded',String(open));
