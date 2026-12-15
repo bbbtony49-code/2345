@@ -24,7 +24,13 @@ document.addEventListener("DOMContentLoaded",function(){
     cta.innerHTML='<a href="tel:0911247783" class="floating-btn" aria-label="撥打電話">📞</a><a href="https://lin.ee/Tns33CH" class="floating-btn" aria-label="LINE 諮詢">💬</a>';
     document.body.appendChild(cta);
   }
-  /* 20261215 dedupe schedule btn: href may carry utm/query */
+  /* 20261215 dedupe2: some pages carry a static fixed schedule anchor OUTSIDE .floating-cta; remove every stray, keep exactly one inside */
+  [].forEach.call(document.querySelectorAll("a"),function(x){
+    if(x.textContent.trim()!=="查看檔期")return;
+    if(cta.contains(x))return;
+    var st=(x.getAttribute("style")||"").replace(/\s/g,"");
+    if(st.indexOf("position:fixed")>-1||x.classList.contains("schedule-btn"))x.remove();
+  });
   var sched=[].filter.call(cta.querySelectorAll("a"),function(x){return (x.getAttribute("href")||"").indexOf("schedule.html")>-1||x.textContent.trim()==="查看檔期";});
   sched.slice(1).forEach(function(x){x.remove();});
   if(!sched.length){
