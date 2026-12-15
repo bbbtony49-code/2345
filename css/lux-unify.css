@@ -210,3 +210,9 @@ main img{border-radius:4px}
 /* 20261215navfix: see js/main.js self-contained nav styles; this marker busts cache */
 #navbar .nav-toggle,#navbar .hm-btn{pointer-events:auto!important;touch-action:manipulation!important}
 @media(max-width:1024px){#navbar .nav-toggle,#navbar .hm-btn{display:block!important;visibility:visible!important;opacity:1!important}}
+
+/*20261215 service card font*/
+.service-overlay h3{font-family:'Noto Serif TC',serif!important;font-size:clamp(1.05rem,4.6vw,1.5rem)!important;font-weight:600!important;letter-spacing:.06em!important;line-height:1.35!important;color:#f3d27a!important;text-shadow:0 2px 14px rgba(0,0,0,.85)!important}
+.service-overlay p{font-size:.86rem!important;line-height:1.65!important;letter-spacing:.03em!important;color:#fff!important;text-shadow:0 1px 10px rgba(0,0,0,.9)!important}
+.service-overlay{background:linear-gradient(to top,rgba(0,0,0,.88),rgba(0,0,0,.25) 65%,transparent)!important;padding:1rem!important}
+.card h3{font-family:'Noto Serif TC',serif!important;letter-spacing:.05em!important;color:#f3d27a!important}
