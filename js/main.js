@@ -17,28 +17,25 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
 })();
 
 /* 2026-12-14 全站統一右下角：電話/LINE 下方補查看檔期（原本方形金色樣式） */
-document.addEventListener("DOMContentLoaded",function(){
-  var cta=document.querySelector(".floating-cta");
-  if(!cta){
-    cta=document.createElement("div");cta.className="floating-cta";
-    cta.innerHTML='<a href="tel:0911247783" class="floating-btn" aria-label="撥打電話">📞</a><a href="https://lin.ee/Tns33CH" class="floating-btn" aria-label="LINE 諮詢">💬</a>';
-    document.body.appendChild(cta);
+/* 20261215 dedupe3 全站強去重：合併多個 floating-cta、移除區外任何 fixed/浮動查看檔期、區內只留一顆；load 後再掃一次防晚注入 */
+(function(){
+  function isSched(x){return (x.getAttribute("href")||"").indexOf("schedule.html")>-1||x.textContent.replace(/\s/g,"").indexOf("查看檔期")>-1;}
+  function dedupe(){
+    var ctas=document.querySelectorAll(".floating-cta"),cta=ctas[0];
+    if(!cta){cta=document.createElement("div");cta.className="floating-cta";cta.innerHTML='<a href="tel:0911247783" class="floating-btn" aria-label="撥打電話">📞</a><a href="https://lin.ee/Tns33CH" class="floating-btn" aria-label="LINE 諮詢">💬</a>';document.body.appendChild(cta);}
+    for(var i=1;i<ctas.length;i++){while(ctas[i].firstChild)cta.appendChild(ctas[i].firstChild);ctas[i].remove();}
+    [].forEach.call(document.querySelectorAll("a"),function(x){
+      if(cta.contains(x)||!isSched(x))return;
+      var pos="";try{pos=getComputedStyle(x).position;}catch(e){}
+      if(pos==="fixed"||x.classList.contains("schedule-btn")||x.classList.contains("floating-btn"))x.remove();
+    });
+    var sched=[].filter.call(cta.querySelectorAll("a"),isSched);
+    sched.slice(1).forEach(function(x){x.remove();});
+    if(!sched.length){var a=document.createElement("a");a.href="/schedule.html";a.className="floating-btn schedule-btn";a.textContent="查看檔期";a.setAttribute("aria-label","查看檔期");cta.appendChild(a);}
   }
-  /* 20261215 dedupe2: some pages carry a static fixed schedule anchor OUTSIDE .floating-cta; remove every stray, keep exactly one inside */
-  [].forEach.call(document.querySelectorAll("a"),function(x){
-    if(x.textContent.trim()!=="查看檔期")return;
-    if(cta.contains(x))return;
-    var st=(x.getAttribute("style")||"").replace(/\s/g,"");
-    if(st.indexOf("position:fixed")>-1||x.classList.contains("schedule-btn"))x.remove();
-  });
-  var sched=[].filter.call(cta.querySelectorAll("a"),function(x){return (x.getAttribute("href")||"").indexOf("schedule.html")>-1||x.textContent.trim()==="查看檔期";});
-  sched.slice(1).forEach(function(x){x.remove();});
-  if(!sched.length){
-    var a=document.createElement("a");
-    a.href="/schedule.html";a.className="floating-btn schedule-btn";a.textContent="查看檔期";a.setAttribute("aria-label","查看檔期");
-    cta.appendChild(a);
-  }
-});
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",dedupe);else dedupe();
+  window.addEventListener("load",function(){dedupe();setTimeout(dedupe,600);});
+})();
 
 ;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261215navfix';document.head.appendChild(l)}})();
 ;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
