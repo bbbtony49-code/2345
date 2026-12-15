@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 
-;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261214l';document.head.appendChild(l)}})();
+;(function(){if(!document.querySelector('link[href*="lux-unify"]')){var l=document.createElement('link');l.rel='stylesheet';l.href='/css/lux-unify.css?v=20261215navfix';document.head.appendChild(l)}})();
 ;(function(){function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}ready(function(){
  var nav=document.getElementById('navbar');
  if(!nav){nav=document.createElement('nav');nav.id='navbar';nav.innerHTML='<a href="/" class="logo"><img src="/assets/images/logo-256.webp" width="42" height="42" alt="舒苑飲食文化"><span class="logo-text">舒苑飲食文化<span class="logo-en">｜Luxury Private Chef</span></span></a><div class="nav-links"><a href="/">首頁</a><a href="/private-chef.html">到府私廚</a><a href="/services.html">服務項目</a><a href="/chef.html">主廚介紹</a><a href="/portfolio.html">服務實例</a><a href="/menu.html">菜單方案</a><a href="/ingredients.html">嚴選食材</a><a href="/areas.html">服務地區</a><a href="/faq.html">Q&A</a></div><a href="/en/" class="lang-switch">EN</a><a href="/contact.html" class="nav-cta">預約諮詢</a>';document.body.insertBefore(nav,document.body.firstChild);document.body.style.paddingTop='72px';return}
@@ -139,4 +139,67 @@ ready(function(){
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
   setTimeout(apply,300);setTimeout(apply,1200);
+})();
+
+/* 20261215navfix: mobile hamburger guaranteed visible + single-bind + self-contained styles (does not depend on lux-unify cache) */
+;(function(){
+ function ready(f){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f()}
+ ready(function(){
+  try{
+   if(!document.getElementById('navfix-20261215')){
+    var st=document.createElement('style');st.id='navfix-20261215';
+    st.textContent=[
+     '#navbar{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:10002!important;display:flex!important;align-items:center!important;gap:8px!important;padding:9px 12px!important;min-height:62px!important;box-sizing:border-box!important;background:rgba(10,9,8,.97)!important;border-bottom:1px solid rgba(212,175,55,.55)!important;overflow:visible!important}',
+     '#navbar .logo{order:1!important;display:inline-flex!important;align-items:center!important;gap:8px!important;min-width:0!important;margin:0!important;text-decoration:none!important}',
+     '#navbar .logo img{width:38px!important;height:38px!important;object-fit:contain!important;flex:0 0 auto!important}',
+     '#navbar .logo-text{display:block!important;color:#f3d27a!important;font-size:15px!important;font-weight:700!important;letter-spacing:.08em!important;white-space:nowrap!important;visibility:visible!important;opacity:1!important}',
+     '#navbar .nav-links{order:2!important}',
+     '#navbar .nav-toggle,#navbar .hm-btn{order:3!important;position:relative!important;top:auto!important;right:auto!important;left:auto!important;display:block!important;visibility:visible!important;opacity:1!important;width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;margin:0 0 0 auto!important;padding:0!important;border:1px solid rgba(212,175,55,.7)!important;border-radius:2px!important;background:#14110c!important;cursor:pointer!important;pointer-events:auto!important;z-index:10003!important;-webkit-tap-highlight-color:transparent!important;touch-action:manipulation!important}',
+     '#navbar .nav-toggle span,#navbar .hm-btn span{display:block!important;position:absolute!important;left:50%!important;top:50%!important;width:24px!important;height:3px!important;background:#fff!important;border-radius:2px!important;transform:translate(-50%,-50%)!important;pointer-events:none!important}',
+     '#navbar .nav-toggle span::before,#navbar .nav-toggle span::after,#navbar .hm-btn span::before,#navbar .hm-btn span::after{content:""!important;display:block!important;position:absolute!important;left:0!important;width:24px!important;height:3px!important;background:#fff!important;border-radius:2px!important}',
+     '#navbar .nav-toggle span::before,#navbar .hm-btn span::before{top:-8px!important}',
+     '#navbar .nav-toggle span::after,#navbar .hm-btn span::after{top:8px!important}',
+     '#navbar .nav-toggle.active span,#navbar .hm-btn.active span{background:transparent!important}',
+     '#navbar .nav-toggle.active span::before,#navbar .hm-btn.active span::before{top:0!important;transform:rotate(45deg)!important}',
+     '#navbar .nav-toggle.active span::after,#navbar .hm-btn.active span::after{top:0!important;transform:rotate(-45deg)!important}',
+     '#navbar .lang-switch{order:4!important;display:inline-flex!important;align-items:center!important;color:#f3d27a!important;border:1px solid rgba(212,175,55,.8)!important;border-radius:2px!important;padding:7px 9px!important;font-size:12px!important;text-decoration:none!important;white-space:nowrap!important;flex:0 0 auto!important}',
+     '#navbar .nav-cta{order:5!important;display:inline-flex!important;align-items:center!important;color:#140e02!important;background:linear-gradient(145deg,#f5d67b,#c9a227)!important;border-radius:2px!important;padding:9px 11px!important;font-size:13px!important;font-weight:800!important;text-decoration:none!important;white-space:nowrap!important;flex:0 0 auto!important}',
+     '.sidebar-nav,.hm-nav{position:fixed!important;left:0!important;top:0!important;width:292px!important;max-width:86vw!important;height:100dvh!important;background:#0d0b09!important;border-right:1px solid rgba(212,175,55,.45)!important;z-index:10001!important;transform:translateX(-105%)!important;transition:transform .3s ease!important;overflow-y:auto!important;padding:84px 0 28px!important;box-sizing:border-box!important;visibility:visible!important}',
+     '.sidebar-nav.active,.hm-nav.active{transform:translateX(0)!important}',
+     '.sidebar-nav a,.hm-nav a{display:block!important;color:#f3ead2!important;text-decoration:none!important;font-size:15px!important;letter-spacing:.1em!important;padding:13px 26px!important;border-bottom:1px solid rgba(212,175,55,.12)!important}',
+     '.sidebar-overlay,.hm-overlay{position:fixed!important;inset:0!important;background:rgba(0,0,0,.62)!important;z-index:10000!important;opacity:0!important;pointer-events:none!important;transition:opacity .3s!important}',
+     '.sidebar-overlay.active,.hm-overlay.active{opacity:1!important;pointer-events:auto!important}',
+     '@media(min-width:1025px){#navbar .nav-toggle,#navbar .hm-btn{display:none!important}#navbar .nav-links{display:flex!important;align-items:center!important;gap:2px!important;margin-left:auto!important}#navbar .nav-links a{color:#e8dfc8!important;text-decoration:none!important;font-size:13px!important;padding:9px 10px!important;white-space:nowrap!important}}',
+     '@media(max-width:1024px){#navbar .nav-links{display:none!important}#navbar .logo-en{display:none!important}}',
+     '@media(max-width:400px){#navbar{gap:5px!important;padding:8px!important}#navbar .logo img{width:34px!important;height:34px!important}#navbar .logo-text{font-size:13px!important;letter-spacing:.03em!important}#navbar .nav-toggle,#navbar .hm-btn{width:38px!important;min-width:38px!important;flex-basis:38px!important}#navbar .lang-switch{padding:6px 7px!important}#navbar .nav-cta{padding:8px 9px!important;font-size:12px!important}}'
+    ].join('\n');
+    document.head.appendChild(st);
+   }
+   var nav=document.getElementById('navbar'); if(!nav)return;
+   var tog=nav.querySelector('.nav-toggle,.hm-btn');
+   if(!tog){tog=document.createElement('button');tog.className='nav-toggle';tog.innerHTML='<span></span>';nav.appendChild(tog)}
+   if(!tog.querySelector('span'))tog.innerHTML='<span></span>';
+   tog.setAttribute('aria-label','開啟導覽');tog.setAttribute('type','button');
+   /* clone strips every older click handler (double-toggle bug), then bind exactly once below */
+   var fresh=tog.cloneNode(true);fresh.removeAttribute('onclick');tog.parentNode.replaceChild(fresh,tog);tog=fresh;
+   var side=document.querySelector('.sidebar-nav,.hm-nav');
+   var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
+   var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+   if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
+   if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
+   var have={};side.querySelectorAll('a').forEach(function(a){have[a.getAttribute('href')]=1;try{have[new URL(a.href).pathname]=1}catch(e){}});
+   links.forEach(function(x){if(!have[x[0]]){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)}});
+   function close(){side.classList.remove('active');ov.classList.remove('active');tog.classList.remove('active');tog.setAttribute('aria-expanded','false')}
+   /* capture-phase single handler wins over older double-bind handlers; stopImmediatePropagation prevents double toggle */
+   tog.addEventListener('click',function(e){
+     e.preventDefault();e.stopPropagation();
+     var open=!side.classList.contains('active');
+     side.classList.toggle('active',open);ov.classList.toggle('active',open);tog.classList.toggle('active',open);
+     tog.setAttribute('aria-expanded',String(open));
+   });
+   ov.addEventListener('click',function(e){e.preventDefault();close()},true);
+   side.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setTimeout(close,80)})});
+   document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  }catch(err){if(window.console)console.error('navfix',err)}
+ });
 })();

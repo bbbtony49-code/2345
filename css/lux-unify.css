@@ -207,3 +207,6 @@ main img{border-radius:4px}
 #navbar .logo-text{display:block!important;visibility:visible!important;opacity:1!important;color:#f3d27a!important;max-width:none!important;overflow:visible!important;white-space:nowrap!important}
 @media(max-width:768px){#navbar .logo-text{display:block!important;font-size:14px!important;letter-spacing:.06em!important}#navbar .logo-en{display:none!important}}
 @media(max-width:400px){#navbar .logo-text{font-size:13px!important;letter-spacing:.03em!important}}
+/* 20261215navfix: see js/main.js self-contained nav styles; this marker busts cache */
+#navbar .nav-toggle,#navbar .hm-btn{pointer-events:auto!important;touch-action:manipulation!important}
+@media(max-width:1024px){#navbar .nav-toggle,#navbar .hm-btn{display:block!important;visibility:visible!important;opacity:1!important}}
