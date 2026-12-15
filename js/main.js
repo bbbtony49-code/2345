@@ -61,7 +61,7 @@ ready(function(){
  var nav=document.getElementById('navbar'); if(!nav)return;
  var tog=nav.querySelector('.nav-toggle,.hm-btn'); if(!tog)return;
  if(hadSidebar)return; /* old pages: original handler binds */
- var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+ var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
  var side=document.createElement('div');side.className='sidebar-nav';
  side.innerHTML=links.map(function(x){return '<a href="'+x[0]+'">'+x[1]+'</a>'}).join('');
  var ov=document.createElement('div');ov.className='sidebar-overlay';
@@ -79,7 +79,7 @@ ready(function(){
  var fresh=tog.cloneNode(true); fresh.removeAttribute('onclick'); tog.parentNode.replaceChild(fresh,tog); tog=fresh;
  var side=document.querySelector('.sidebar-nav,.hm-nav');
  var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
- var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+ var links=[['/','首頁'],['/private-chef.html','到府私廚'],['/services.html','服務項目'],['/chef.html','主廚介紹'],['/chef-team.html','主廚團隊'],['/portfolio.html','服務實例'],['/menu.html','菜單方案'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
  if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
  if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
  var have={}; side.querySelectorAll('a').forEach(function(a){have[a.getAttribute('href')]=1;have[a.pathname]=1});
