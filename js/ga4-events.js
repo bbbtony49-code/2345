@@ -56,15 +56,16 @@
   function buildUrl() {
     var title = (document.title || '').split('｜')[0].replace(/\s+/g, ' ').trim().slice(0, 24);
     var lines = [
-      '您好，我想詢問到府私廚／外燴服務',
-      '來源頁面：' + (title || '官網') + '（' + location.pathname + '）',
+      '您好，我想詢問到府私廚／外燴（來源：' + (title || '官網') + '）',
+      '姓名：',
+      '電話：',
       '日期：',
-      '時段（午餐／晚餐）：',
-      '地點（縣市區）：',
+      '用餐時間：',
       '人數：',
-      '場合：',
-      '預算範圍：',
-      '飲食限制或其他需求：'
+      '餐宴形式：',
+      '預算：',
+      '飲食禁忌：',
+      '地址：'
     ];
     return 'https://line.me/R/oaMessage/' + OA_ID + '/?' + encodeURIComponent(lines.join('\n'));
   }

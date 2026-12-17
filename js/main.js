@@ -78,15 +78,16 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
       '人數：',
       '餐宴形式：',
       '預算：',
-      '飲食禁忌：'
+      '飲食禁忌：',
+      '地址：'
     ].join('\n');
     return 'https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);
   }
   function apply(){
     var url=buildUrl();
     document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){
-      if(a.dataset.linePrefill==='20261215short2')return;
-      a.dataset.linePrefill='20261215short2';
+      if(a.dataset.linePrefill==='20261217addr')return;
+      a.dataset.linePrefill='20261217addr';
       var hadOnclick=a.hasAttribute('onclick');
       if(hadOnclick)a.removeAttribute('onclick');
       a.href=url;
@@ -205,7 +206,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
    if(ENMAP[href])a.setAttribute('href',ENMAP[href]);
   });
   document.querySelectorAll('.schedule-btn').forEach(function(a){a.textContent='Availability';a.href='/en/schedule.html';});
-  var msg=['Hello, I would like to inquire about private chef / catering (source: English site)','Name:','Phone (WhatsApp):','Date:','Time (Lunch 12:00 / Dinner 18:00):','Guests:','Event format:','Budget:','Dietary restrictions:'].join('\n');
+  var msg=['Hello, I would like to inquire about private chef / catering (source: English site)','Name:','Phone (WhatsApp):','Date:','Time (Lunch 12:00 / Dinner 18:00):','Guests:','Event format:','Budget:','Dietary restrictions:','Address:'].join('\n');
   var url='https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);
   document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){a.href=url;});
  }
