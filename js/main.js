@@ -25,7 +25,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
     if(!cta){cta=document.createElement("div");cta.className="floating-cta";cta.innerHTML='<a href="tel:0911247783" class="floating-btn" aria-label="撥打電話">📞</a><a href="https://lin.ee/Tns33CH" class="floating-btn" aria-label="LINE 諮詢">💬</a>';document.body.appendChild(cta);}
     for(var i=1;i<ctas.length;i++){while(ctas[i].firstChild)cta.appendChild(ctas[i].firstChild);ctas[i].remove();}
     [].forEach.call(document.querySelectorAll("a"),function(x){
-      if(cta.contains(x)||!isSched(x))return;
+      if(cta.contains(x)||!isSched(x))return;if(x.closest&&x.closest("#navbar,.sidebar-nav,.nav-links,nav,header"))return;/*20261217 dedupe5:導覽連結不刪，只去重右下浮動*/
       var pos="",el=x;try{while(el&&el!==document.body){if(getComputedStyle(el).position==="fixed"){pos="fixed";break;}el=el.parentElement;}}catch(e){}
       if(pos==="fixed"||x.classList.contains("schedule-btn")||x.classList.contains("floating-btn"))x.remove();
     });
