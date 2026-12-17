@@ -187,3 +187,28 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
   }catch(err){if(window.console)console.error('navfix',err)}
  });
 })();
+
+/* 20261217 en-main: English main pages, corresponding zh/en switch, English LINE prefill */
+(function(){
+ var ENMAP={'/':'/en/','/index.html':'/en/','/private-chef.html':'/en/private-chef.html','/private-chef-recommendation-guide.html':'/en/private-chef-recommendation-guide.html','/services.html':'/en/services.html','/chef.html':'/en/chef.html','/portfolio.html':'/en/portfolio.html','/menu.html':'/en/menu.html','/schedule.html':'/en/schedule.html','/budget-planning.html':'/en/budget-planning.html','/contact.html':'/en/contact.html'};
+ var isEn=location.pathname.indexOf('/en/')===0;
+ function apply(){
+  document.querySelectorAll('.lang-switch').forEach(function(a){
+   if(isEn){var zh=location.pathname.replace('/en/','/');if(zh==='/index.html')zh='/';a.href=zh;a.textContent='中文';}
+   else{a.href=ENMAP[location.pathname]||'/en/';a.textContent='EN';}
+  });
+  if(!isEn)return;
+  var labels={'首頁':'Home','主廚到府私廚':'Private Chef','外燴服務項目':'Catering Services','專業主廚介紹':'Our Chefs','大師級師資團隊':'Chef Team','團隊服務實例':'Event Highlights','菜色方案參考':'Sample Menus','嚴選食材':'Ingredients','服務地區':'Areas','預約檔期':'Availability','預算規劃':'Budget','廚房場地':'Venue Check','企業合規':'Corporate','季節餐桌':'Seasonal','私人遊艇私廚':'Yacht Chef','私人飛機餐':'Jet Catering','商務航空私廚':'Aviation Chef','預約諮詢':'Book Now','查看檔期':'Availability','EN / English':'中文'};
+  document.querySelectorAll('#navbar a,.sidebar-nav a').forEach(function(a){
+   var t=a.textContent.trim();if(labels[t])a.textContent=labels[t];
+   var href=a.getAttribute('href')||'';
+   if(ENMAP[href])a.setAttribute('href',ENMAP[href]);
+  });
+  document.querySelectorAll('.schedule-btn').forEach(function(a){a.textContent='Availability';a.href='/en/schedule.html';});
+  var msg=['Hello, I would like to inquire about private chef / catering (source: English site)','Name:','Phone (WhatsApp):','Date:','Time (Lunch 12:00 / Dinner 18:00):','Guests:','Event format:','Budget:','Dietary restrictions:'].join('\n');
+  var url='https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);
+  document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){a.href=url;});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
+ setTimeout(apply,400);setTimeout(apply,1400);
+})();
