@@ -260,3 +260,12 @@ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:to
  .sidebar-nav a,.hm-nav a{padding:14px 24px}
  footer{padding-bottom:7rem!important}
 }
+
+/*20261217 bright-gold: red text -> bright gold/white, red only small accent*/
+.day .st,.near{color:#ffd24d!important}
+.day.selected .st,.day.on .st{color:#fff6dd!important}
+.wd.sun,.month .wd.sun{color:#ffe9a8!important;background:rgba(212,175,55,.12)!important}
+h1{border-left-color:#d4af37!important}
+h2::after{background:linear-gradient(90deg,#d4af37,transparent)!important}
+main h2,main h3{color:#f3d27a}
+main p,main li{color:#f7f5ef}
