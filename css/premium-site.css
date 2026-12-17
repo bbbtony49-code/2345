@@ -11,3 +11,17 @@ h1, h2, h3, .hero-subtitle, .page-hero-content h2{ text-wrap: balance;}
 .page-hero-content p{text-shadow:0 1px 3px rgba(0,0,0,.9)}
 .breadcrumb-nav{justify-content:flex-start;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 @media (hover:none){.gallery-caption{opacity:1;padding:1rem;background:linear-gradient(to top,rgba(10,10,10,.88) 8%,transparent 55%)}.gallery-caption p{font-size:.85rem;line-height:1.5}}
+
+/* luxury-design-20261217 board-approved */
+:root{--lux-black:#0B0B0B;--lux-gold:#C9A227;--lux-gold2:#E5C76B;--lux-red:#8B1E1E;--lux-cream:#F7F3EA}
+body{line-height:1.85;letter-spacing:.02em}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;letter-spacing:.04em;line-height:1.35;text-wrap:balance;word-break:keep-all}
+h1{font-size:clamp(28px,5vw,44px)}h2{font-size:clamp(23px,3.5vw,32px);margin-top:2.6rem}
+p{margin-bottom:18px;line-height:1.85}
+section{padding-top:clamp(44px,7vw,72px);padding-bottom:clamp(44px,7vw,72px)}
+.btn,.cta,button,a[class*="btn"]{border-radius:0!important}
+.card,[class*="card"]{border-radius:0!important;border-color:rgba(201,162,39,.35)}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+img{max-width:100%;height:auto}
+.floating-cta{transform:scale(.82);transform-origin:bottom right;opacity:.96}
+@media(max-width:768px){body{font-size:15px}.floating-cta{transform:scale(.72)}main{padding-right:12px}}
