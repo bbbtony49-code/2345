@@ -61,3 +61,14 @@ img,video{object-fit:contain!important}
 .hero-intro-wrap{padding-top:2rem!important;padding-bottom:1rem!important}
 .hero-intro{max-width:760px!important;margin:0 auto!important;text-align:center;line-height:2.05!important}
 @media(max-width:420px){.hero-subtitle{white-space:normal;text-wrap:balance}.hero-manifesto{letter-spacing:.06em}.hero-title-main{letter-spacing:.04em}}
+
+/* 首頁主廚段排版整理 2026-12-21：姓名統一列、創辦人兩行置中不孤字、層次收斂 */
+.chef-eeat{padding-top:clamp(2.6rem,6vw,4.5rem)!important;padding-bottom:clamp(2.6rem,6vw,4.5rem)!important}
+.chef-heading{text-align:center}
+.chef-name{white-space:nowrap;font-size:clamp(1.42rem,6vw,2.55rem)!important;letter-spacing:.13em!important;line-height:1.35!important;margin-bottom:.3rem!important}
+.chef-name::after{content:"";display:block;width:76px;height:1px;margin:.95rem auto .15rem;background:linear-gradient(90deg,transparent,var(--gold,#c9a45c),transparent)}
+.chef-signature{margin-bottom:.85rem!important;line-height:1.4}
+.chef-title{line-height:1.95!important;margin-bottom:1.4rem!important;letter-spacing:.1em!important}
+.chef-title>span{display:block;white-space:nowrap}
+@media(min-width:769px){.chef-title>span{display:inline}.chef-title-mvp::before{content:" ・ "}}
+@media(max-width:768px){.chef-layout{gap:1.15rem!important}.chef-title{font-size:.98rem!important}}
