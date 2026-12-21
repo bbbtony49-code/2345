@@ -72,3 +72,44 @@ img,video{object-fit:contain!important}
 .chef-title>span{display:block;white-space:nowrap}
 @media(min-width:769px){.chef-title>span{display:inline}.chef-title-mvp::before{content:" ・ "}}
 @media(max-width:768px){.chef-layout{gap:1.15rem!important}.chef-title{font-size:.98rem!important}}
+
+/* 首頁精品入站動畫 2026-12-21：黑幕金線展開→品牌淡入→帷幕開→hero逐行上浮，總長約2.5秒可跳過 */
+.site-entrance{background:radial-gradient(ellipse at 50% 42%,#16130c 0,#050505 62%)!important}
+.entrance-curtain{background:linear-gradient(180deg,#0d0c09,#050505)!important}
+.entrance-curtain.left{border-right:1px solid rgba(212,175,55,.55)}
+.entrance-curtain.right{border-left:1px solid rgba(212,175,55,.55)}
+.entrance-frame::before{content:"";position:absolute;left:50%;top:50%;width:min(46vw,340px);height:1px;transform:translate(-50%,-50%) scaleX(0);background:linear-gradient(90deg,transparent,#f3d27a,transparent);animation:luxLineExpand 1.15s cubic-bezier(.22,1,.36,1) .1s forwards;pointer-events:none}
+@keyframes luxLineExpand{to{transform:translate(-50%,-50%) scaleX(1);opacity:.35}}
+.entrance-eyebrow{animation:luxEyebrowIn 1s cubic-bezier(.22,1,.36,1) .45s forwards!important}
+@keyframes luxEyebrowIn{from{opacity:0;letter-spacing:.18em;transform:translateY(10px)}to{opacity:1;letter-spacing:.46em;transform:none}}
+.entrance-brand{animation:luxBrandIn 1.05s cubic-bezier(.22,1,.36,1) .6s forwards,luxShimmer 2.2s ease-in-out .7s 1!important}
+@keyframes luxBrandIn{from{opacity:0;letter-spacing:.34em;transform:translateY(14px);filter:blur(6px)}to{opacity:1;letter-spacing:.14em;transform:none;filter:none}}
+@keyframes luxShimmer{from{background-position:120% center}to{background-position:-120% center}}
+.entrance-skip{position:absolute;right:1.1rem;bottom:1.1rem;z-index:6;background:transparent!important;border:1px solid rgba(212,175,55,.5)!important;color:#f3d27a!important;padding:.42rem 1rem!important;font-size:.78rem;letter-spacing:.3em;text-indent:.3em;cursor:pointer;opacity:0;animation:luxFadeIn .6s ease .9s forwards}
+@keyframes luxFadeIn{to{opacity:.35}}
+/* hero 背景緩慢推近（完整呈現不裁主體） */
+.hero{overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url(/assets/images/taipei-vip-clubhouse-round-table-room.webp) center/contain no-repeat #0a0a0a;transform:scale(1);will-change:transform}
+body.hero-play .hero-bg{animation:luxKenBurns 9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes luxKenBurns{from{transform:scale(1)}to{transform:scale(1.045)}}
+.hero-content{z-index:3!important}
+/* hero 逐行上浮：JS啟用才隱藏，無JS內容照常顯示不擋SEO */
+body.lux-anim:not(.hero-play) .hero-eyebrow,body.lux-anim:not(.hero-play) .hero-manifesto,body.lux-anim:not(.hero-play) .hero-title,body.lux-anim:not(.hero-play) .hero-subtitle,body.lux-anim:not(.hero-play) .hero-trust,body.lux-anim:not(.hero-play) .hero-btns,body.lux-anim:not(.hero-play) .hero-review-link{opacity:0}
+body.hero-play .hero-eyebrow{animation:luxRise .9s cubic-bezier(.22,1,.36,1) .05s both}
+body.hero-play .hero-manifesto{animation:luxRise .95s cubic-bezier(.22,1,.36,1) .22s both}
+body.hero-play .hero-title{animation:luxRise 1s cubic-bezier(.22,1,.36,1) .42s both}
+body.hero-play .hero-subtitle{animation:luxRise .9s cubic-bezier(.22,1,.36,1) .68s both}
+body.hero-play .hero-trust{animation:luxRise .9s cubic-bezier(.22,1,.36,1) .88s both}
+body.hero-play .hero-btns{animation:luxRise .9s cubic-bezier(.22,1,.36,1) 1.08s both}
+body.hero-play .hero-review-link{animation:luxRise .9s cubic-bezier(.22,1,.36,1) 1.26s both}
+@keyframes luxRise{from{opacity:0;transform:translateY(26px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+/* H1 金色掃光 */
+body.hero-play .hero-title-main{background:linear-gradient(100deg,#f3d27a 20%,#fff6d8 42%,#d4af37 55%,#f3d27a 75%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:luxShimmer 2.4s ease-in-out .9s 1}
+@media(prefers-reduced-motion:reduce){
+.site-entrance{display:none!important}
+.hero-bg,body.hero-play .hero-bg{animation:none!important;transform:none!important}
+body.lux-anim .hero-eyebrow,body.lux-anim .hero-manifesto,body.lux-anim .hero-title,body.lux-anim .hero-subtitle,body.lux-anim .hero-trust,body.lux-anim .hero-btns,body.lux-anim .hero-review-link{opacity:1!important;animation:none!important}
+body.hero-play .hero-title-main{animation:none!important;-webkit-text-fill-color:#f3d27a}
+}
+
+.entrance-sub{white-space:nowrap;font-size:clamp(.68rem,3.2vw,.82rem)!important;letter-spacing:.05em!important}
