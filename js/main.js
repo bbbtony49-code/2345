@@ -151,9 +151,9 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
    var fresh=tog.cloneNode(true);fresh.removeAttribute('onclick');tog.parentNode.replaceChild(fresh,tog);tog=fresh;
    var side=document.querySelector('.sidebar-nav,.hm-nav');
    var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
-   /* 20261221 navgroup: grouped hamburger, same list desktop+mobile */
+   /* 20261221 navslim: grouped hamburger, cities folded into 服務地區 entry only */
    var groups=[
-    ['主廚到府私廚',[['/private-chef.html','主廚到府私廚總覽'],['/private-chef-recommendation-guide.html','私廚外燴推薦指南'],['/private-chef-taipei.html','台北到府私廚'],['/private-chef-newtaipei.html','新北到府私廚'],['/private-chef-taoyuan.html','桃園到府私廚'],['/private-chef-hsinchu.html','新竹到府私廚'],['/private-chef-miaoli.html','苗栗到府私廚'],['/private-chef-yilan.html','宜蘭到府私廚'],['/private-chef-taichung.html','台中到府私廚'],['/private-chef-kaohsiung.html','高雄到府私廚'],['/areas.html','全部服務地區']]],
+    ['主廚到府私廚',[['/private-chef.html','主廚到府私廚總覽'],['/private-chef-recommendation-guide.html','私廚外燴推薦指南'],['/areas.html','服務地區']]],
     ['外燴服務項目',[['/services.html','外燴服務項目總覽'],['/corporate-catering.html','企業精品外燴'],['/vip-banquet.html','VIP董事長餐宴'],['/family-banquet.html','到府豪宅家宴'],['/buffet-catering-taipei.html','Buffet自助餐外燴'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚']]],
     ['專業主廚介紹',[['/chef.html','專業主廚介紹'],['/chef-team.html','大師級師資團隊'],['/about.html','關於舒苑'],['/ingredients.html','嚴選食材'],['/seasonal-table.html','季節餐桌']]],
     ['團隊服務實例',[['/portfolio.html','團隊服務實例・作品圖庫'],['/private-chef-cases.html','全部案例列表'],['/videos.html','餐宴影片'],['/guest-review.html','客人評價'],['/blog/index.html','私廚專欄']]],
