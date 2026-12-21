@@ -232,3 +232,22 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
  setTimeout(apply,400);setTimeout(apply,1400);
 })();
+
+/* 2026-12-21 logo來源徹底修復：實站logo圖檔本體損壞，img來源改指向去背前正確原圖 */
+(function(){
+ var LOGO256='https://cdn.jsdelivr.net/gh/bbbtony49-code/2345@81761afd13215d7e1645fa7589bdd92d0b7e57c9/assets/images/logo-256.webp';
+ var LOGO='https://cdn.jsdelivr.net/gh/bbbtony49-code/2345@81761afd13215d7e1645fa7589bdd92d0b7e57c9/assets/images/logo.webp';
+ function fixLogo(){
+  document.querySelectorAll('img').forEach(function(img){
+   var s=img.getAttribute('src')||'';
+   if(s.indexOf('assets/images/logo-256.webp')>-1||img.classList.contains('entrance-logo')||(img.closest&&img.closest('.logo'))){
+     if(img.src!==LOGO256){img.removeAttribute('srcset');img.src=LOGO256;}
+   }else if(s.indexOf('assets/images/logo.webp')>-1||s.indexOf('assets/images/logo-w')>-1){
+     if(img.src!==LOGO){img.removeAttribute('srcset');img.src=LOGO;}
+   }
+  });
+ }
+ fixLogo();
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fixLogo);
+ setTimeout(fixLogo,300);setTimeout(fixLogo,1200);
+})();
