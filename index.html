@@ -1534,9 +1534,9 @@ function gtag_report_conversion_line(url) {
 <style id="home-rails-20261221">
 /* 首頁橫向滑動列：核心服務保留原樣，其他卡片區左右滑 */
 .rail-wrap{position:relative}
-.rail{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;touch-action:pan-x pan-y;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:1rem;padding:.5rem .25rem 1rem;cursor:grab}
+.rail{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:none;scroll-behavior:auto!important;touch-action:pan-x pan-y;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:1rem;padding:.5rem .25rem 1rem;cursor:grab}
 .rail::-webkit-scrollbar{display:none}
-.rail>*{flex:0 0 min(78vw,340px);scroll-snap-align:start;min-width:0}
+.rail>*{flex:0 0 min(78vw,340px);scroll-snap-align:none;min-width:0}
 .rail .case-image img,.rail img{object-fit:contain!important}
 .rail-btn{position:absolute;top:42%;z-index:5;width:42px;height:42px;border:1px solid rgba(212,175,55,.7);background:rgba(10,10,10,.85);color:#f3d27a;font-size:20px;cursor:pointer}
 .rail-prev{left:-6px}.rail-next{right:-6px}
@@ -1544,35 +1544,46 @@ function gtag_report_conversion_line(url) {
 @media(max-width:640px){.rail>*{flex-basis:80vw}.rail-btn{display:none}}
 </style>
 <script id="home-rails-js">
-document.addEventListener('DOMContentLoaded',function(){
- var sels=['.cases-grid','.region-grid','.media-grid','.faq-grid','.articles-grid','.process-grid','.in-depth-grid','.seo-info-grid','.why-us .grid-3','.reviews-section .grid-3','section .grid-4'];
- var seen=new Set();
- sels.forEach(function(sel){document.querySelectorAll(sel).forEach(function(el){
-  if(seen.has(el)||el.closest('.services-section'))return; seen.add(el);
-  if(el.children.length<3)return;
-  el.classList.add('rail');
-  var wrap=document.createElement('div');wrap.className='rail-wrap';
-  el.parentNode.insertBefore(wrap,el);wrap.appendChild(el);
-  ['‹','›'].forEach(function(t,i){var b=document.createElement('button');b.className='rail-btn '+(i?'rail-next':'rail-prev');b.textContent=t;b.setAttribute('aria-label',i?'向右滑':'向左滑');
-   b.onclick=function(){el.scrollBy({left:(i?1:-1)*el.clientWidth*.8,behavior:'smooth'})};wrap.appendChild(b);});
-  var hint=document.createElement('p');hint.className='rail-hint';hint.textContent='← 自動輪播・左右滑動看更多 →';wrap.appendChild(hint);
-  var down=false,sx=0,sl=0,paused=false,resume;
-  function pause(){paused=true;clearTimeout(resume);resume=setTimeout(function(){paused=false},6000)}
-  el.addEventListener('pointerdown',function(e){down=true;sx=e.clientX;sl=el.scrollLeft;pause()});
-  window.addEventListener('pointerup',function(){down=false});
-  el.addEventListener('pointermove',function(e){if(down&&e.pointerType==='mouse')el.scrollLeft=sl-(e.clientX-sx)});
-  el.addEventListener('touchstart',pause,{passive:true});
-  el.addEventListener('mouseenter',function(){paused=true});
-  el.addEventListener('mouseleave',function(){paused=false});
-  setInterval(function(){
-   if(paused||document.hidden)return;
-   var r=el.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight)return;
-   var step=el.children[0]?el.children[0].offsetWidth+16:el.clientWidth*.8;
-   if(el.scrollLeft+el.clientWidth>=el.scrollWidth-8){el.scrollTo({left:0,behavior:'smooth'})}
-   else{el.scrollBy({left:step,behavior:'smooth'})}
-  },3500);
- });});
-});
+(function(){
+ function init(){
+  var sels=['.cases-grid','.region-grid','.media-grid','.faq-grid','.articles-grid','.process-grid','.in-depth-grid','.seo-info-grid','.why-us .grid-3','.reviews-section .grid-3','section .grid-4'];
+  var seen=new Set();
+  sels.forEach(function(sel){document.querySelectorAll(sel).forEach(function(el){
+   if(seen.has(el)||el.closest('.services-section')||el.dataset.railReady)return; seen.add(el);
+   if(el.children.length<3)return;
+   el.dataset.railReady='1'; el.classList.add('rail');
+   var wrap=document.createElement('div');wrap.className='rail-wrap';
+   el.parentNode.insertBefore(wrap,el);wrap.appendChild(el);
+   ['‹','›'].forEach(function(t,i){var b=document.createElement('button');b.type='button';b.className='rail-btn '+(i?'rail-next':'rail-prev');b.textContent=t;b.setAttribute('aria-label',i?'向右滑':'向左滑');
+    b.onclick=function(){el.scrollBy({left:(i?1:-1)*el.clientWidth*.8,behavior:'smooth'})};wrap.appendChild(b);});
+   var hint=document.createElement('p');hint.className='rail-hint';hint.textContent='← 自動輪播・左右滑動看更多 →';wrap.appendChild(hint);
+   var dir=1,paused=false,resumeTimer=0,last=performance.now(),visible=true;
+   function pause(ms){paused=true;clearTimeout(resumeTimer);resumeTimer=setTimeout(function(){paused=false;last=performance.now()},ms||2500)}
+   el.addEventListener('touchstart',function(){pause(3000)},{passive:true});
+   el.addEventListener('touchend',function(){pause(1800)},{passive:true});
+   el.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')pause(3000)});
+   el.addEventListener('wheel',function(){pause(2500)},{passive:true});
+   el.addEventListener('mouseenter',function(){paused=true});
+   el.addEventListener('mouseleave',function(){paused=false;last=performance.now()});
+   if('IntersectionObserver' in window){new IntersectionObserver(function(es){visible=es[0].isIntersecting;last=performance.now()},{rootMargin:'120px'}).observe(el)}
+   function tick(now){
+    var dt=Math.min(50,now-last); last=now;
+    if(!paused&&visible&&!document.hidden){
+     var max=el.scrollWidth-el.clientWidth;
+     if(max>4){
+      el.scrollLeft += dir*0.045*dt; /* 約45px/秒，第一張開始就連續動 */
+      if(el.scrollLeft>=max-1){el.scrollLeft=max;dir=-1}
+      else if(el.scrollLeft<=0){el.scrollLeft=0;dir=1}
+     }
+    }
+    requestAnimationFrame(tick);
+   }
+   el.scrollLeft=0;
+   requestAnimationFrame(tick);
+  });});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
 </script>
 </body>
 </html>
