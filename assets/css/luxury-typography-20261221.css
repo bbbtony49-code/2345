@@ -211,3 +211,12 @@ section{scroll-margin-top:76px}
 }
 /* floating CTA: smaller, edge, translucent so text remains readable */
 .floating-contact,.float-contact,.quick-contact,.fixed-cta,.floating-cta{transform:scale(.82)!important;transform-origin:bottom right!important;opacity:.94}
+
+/* 20261221 home typography restrained: intro readable, headings moderate, floating buttons slightly larger */
+.hero-intro{font-size:1rem!important;line-height:1.9!important;letter-spacing:.02em!important;color:#f3ead2!important;text-align:left!important;max-width:720px!important;margin:0 auto!important;font-weight:400!important}
+.hero-intro-wrap{padding:1.4rem 1.25rem .8rem!important}
+h2,.section-title,.brand-stats-title{font-size:clamp(1.35rem,5vw,1.9rem)!important;line-height:1.45!important;letter-spacing:.06em!important;font-style:normal!important;margin:2rem 0 1rem!important;text-wrap:balance}
+p{line-height:1.85}
+.floating-contact,.float-contact,.quick-contact,.fixed-cta,.floating-cta{transform:scale(.95)!important;transform-origin:bottom right!important;opacity:1!important;right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important}
+.floating-btn{min-width:48px!important;min-height:48px!important;font-size:1rem!important}
+@media(max-width:640px){.hero-intro{font-size:.98rem!important;line-height:1.85!important}.hero-intro-wrap{padding:1.2rem 1.1rem .6rem!important}h2,.section-title,.brand-stats-title{font-size:1.35rem!important}}
