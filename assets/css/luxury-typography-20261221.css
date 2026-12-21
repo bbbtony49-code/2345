@@ -226,3 +226,34 @@ p{line-height:1.85}
 .hero-chef-en{font-family:'Cormorant Garamond','Playfair Display',serif!important;font-style:italic;letter-spacing:.08em;text-indent:0;font-size:.82em}
 .hero-subtitle{white-space:nowrap}
 @media(max-width:420px){.hero-chef{font-size:clamp(1.05rem,5vw,1.35rem)!important;letter-spacing:.18em!important;text-indent:.18em}.hero-subtitle{white-space:nowrap;font-size:clamp(.82rem,3.6vw,1rem)!important;letter-spacing:.08em!important}}
+
+/* 20261221 home final audit: restrained luxury, mobile hierarchy/spacing/buttons/rails/floating */
+html,body{overflow-x:clip!important;max-width:100%}
+img{max-width:100%;height:auto}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-subtitle{font-size:clamp(.92rem,3.6vw,1.12rem)!important;line-height:1.6!important;color:#fff6d8!important;text-shadow:0 2px 12px rgba(0,0,0,.95)!important;margin:.1rem auto .9rem!important;text-align:center}
+section{padding-top:clamp(2.2rem,6vw,3.6rem)!important;padding-bottom:clamp(2.2rem,6vw,3.6rem)!important}
+.hero{padding-top:0!important;padding-bottom:0!important}
+h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
+.section-sub,.section-desc{line-height:1.8!important;margin-bottom:1.4rem!important}
+.card,.case-card,.service-card,.region-card,.media-card,.article-card,.rs-card{border-radius:4px!important}
+.case-content,.card{padding:1.15rem!important}
+.btn,.sy-btn{min-height:44px!important;border-radius:3px!important}
+.floating-cta{right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;transform:scale(.95)!important;transform-origin:bottom right!important;z-index:60!important}
+.floating-btn{min-width:48px!important;min-height:48px!important}
+@media(max-width:640px){
+ section{padding-left:1.05rem!important;padding-right:1.05rem!important}
+ .hero{padding-left:0!important;padding-right:0!important}
+ .hero-content{padding:5.4rem 1rem 1.9rem!important}
+ .hero-eyebrow-en{font-size:1.02rem!important;letter-spacing:.26em!important;text-indent:.26em}
+ .hero-eyebrow-name{font-size:1.45rem!important;letter-spacing:.3em!important;text-indent:.3em}
+ .hero-manifesto{font-size:1.55rem!important;line-height:1.45!important}
+ .hero-title-main{font-size:1.42rem!important;line-height:1.5!important;letter-spacing:.04em!important}
+ .hero-chef{font-size:1.18rem!important}
+ .hero-btns{display:flex!important;gap:.55rem!important;justify-content:center!important;flex-wrap:nowrap!important}
+ .hero-btns a{flex:1 1 0!important;max-width:180px!important;padding:.62rem .4rem!important;font-size:.92rem!important;min-height:44px!important;white-space:nowrap!important}
+ .hero-intro-wrap{padding:1.25rem 1.1rem .4rem!important}
+ .hero-intro{font-size:.98rem!important;line-height:1.9!important}
+ body{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
