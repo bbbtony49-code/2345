@@ -42,3 +42,22 @@ img,video{object-fit:contain!important}
 .page-hero-bg{object-fit:contain!important;background:#0a0a0a}
 .hero{background-size:contain!important;background-color:#0a0a0a!important}
 #navbar .logo img,.logo img,.entrance-logo{object-fit:contain!important}
+
+/* 2026-12-21 首頁 hero 排版整理：眉題兩行、主標不孤字、H1統一列、首屏減層次 */
+.hero-content{text-align:center!important;max-width:920px;margin:0 auto;padding:0 1.25rem}
+.hero-eyebrow{display:block!important;text-align:center;margin:0 0 1.4rem!important}
+.hero-eyebrow-en{display:block;font-family:var(--display,serif);text-transform:uppercase;letter-spacing:.42em;text-indent:.42em;font-size:clamp(.72rem,2.6vw,.95rem);color:var(--lux-gold-l);line-height:1.6}
+.hero-eyebrow-name{display:block;margin-top:.45rem;font-family:var(--serif,serif);letter-spacing:.5em;text-indent:.5em;font-size:clamp(.95rem,3.4vw,1.15rem);color:#fff;line-height:1.6;white-space:nowrap}
+.hero-manifesto{white-space:nowrap!important;text-align:center;font-family:var(--serif,serif);font-size:clamp(1.45rem,6.2vw,2.6rem)!important;letter-spacing:.12em;text-indent:.12em;line-height:1.5!important;color:#fff;margin:0 auto 1.2rem!important;max-width:none!important}
+.hero-title{text-align:center;margin:0 auto 1.1rem!important}
+.hero-title-main{display:block;white-space:nowrap;font-size:clamp(1.55rem,6.8vw,3.2rem);letter-spacing:.08em;text-indent:.08em;line-height:1.45;color:var(--lux-gold-l)}
+.hero-title-brand{display:block;margin-top:.55rem;font-size:clamp(1.05rem,4.4vw,1.7rem);letter-spacing:.62em;text-indent:.62em;line-height:1.5;color:#fff}
+.hero-title-brand::before{content:"";display:block;width:72px;height:1px;background:var(--lux-gold);margin:0 auto .8rem;opacity:.8}
+.hero-subtitle{border-bottom:none!important;text-align:center;font-size:clamp(.95rem,3.8vw,1.25rem)!important;letter-spacing:.14em;line-height:1.7!important;color:var(--lux-ink);margin:0 auto 1.3rem!important;padding-bottom:0!important;white-space:nowrap}
+.hero-subtitle::after{display:none!important}
+.hero-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.1rem;margin:0 auto 1.4rem;padding:0;list-style:none;font-size:.85rem;letter-spacing:.08em;color:var(--lux-muted)}
+.hero-trust li{margin:0!important}
+.hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.hero-intro-wrap{padding-top:2rem!important;padding-bottom:1rem!important}
+.hero-intro{max-width:760px!important;margin:0 auto!important;text-align:center;line-height:2.05!important}
+@media(max-width:420px){.hero-subtitle{white-space:normal;text-wrap:balance}.hero-manifesto{letter-spacing:.06em}.hero-title-main{letter-spacing:.04em}}
