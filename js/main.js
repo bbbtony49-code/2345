@@ -244,7 +244,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  function sourceName(){if(MAP[location.pathname])return MAP[location.pathname];var t=(document.title||'').split(/[｜|]/)[0].trim();return t||'官網';}
  function buildUrl(){var msg=['您好，我想詢問到府私廚／外燴（來源：'+sourceName()+'）','姓名：','電話：','日期：','用餐時間：','人數：','餐宴形式：','預算：','飲食禁忌：','地址：'].join('\n');return 'https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);}
  function isLine(a){var h=(a.getAttribute('href')||'');return h.indexOf('lin.ee')>-1||h.indexOf('line.me')>-1;}
- function apply(){var url=buildUrl();document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){a.href=url;a.removeAttribute('onclick');a.dataset.linePrefill='20261221nine';});}
+ function apply(){var url=buildUrl();document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){a.href=url;a.removeAttribute('onclick');a.dataset.linePrefill='20261221line599';});}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
  setTimeout(apply,300);setTimeout(apply,1200);setTimeout(apply,2500);
  document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||!isLine(a))return;var url=buildUrl();if(a.href!==url)a.href=url;},true);
