@@ -220,3 +220,9 @@ p{line-height:1.85}
 .floating-contact,.float-contact,.quick-contact,.fixed-cta,.floating-cta{transform:scale(.95)!important;transform-origin:bottom right!important;opacity:1!important;right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important}
 .floating-btn{min-width:48px!important;min-height:48px!important;font-size:1rem!important}
 @media(max-width:640px){.hero-intro{font-size:.98rem!important;line-height:1.85!important}.hero-intro-wrap{padding:1.2rem 1.1rem .6rem!important}h2,.section-title,.brand-stats-title{font-size:1.35rem!important}}
+
+/* 20261221 hero chef line + short SEO subtitle */
+.hero-chef{margin:.15rem auto .55rem!important;text-align:center;font-family:'LXGW WenKai TC','Noto Serif TC',serif!important;font-size:clamp(1.25rem,4.8vw,1.95rem)!important;letter-spacing:.3em!important;text-indent:.3em;line-height:1.5!important;color:#ffe9a8!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,1),0 0 24px rgba(255,210,77,.45)!important;white-space:nowrap}
+.hero-chef-en{font-family:'Cormorant Garamond','Playfair Display',serif!important;font-style:italic;letter-spacing:.08em;text-indent:0;font-size:.82em}
+.hero-subtitle{white-space:nowrap}
+@media(max-width:420px){.hero-chef{font-size:clamp(1.05rem,5vw,1.35rem)!important;letter-spacing:.18em!important;text-indent:.18em}.hero-subtitle{white-space:nowrap;font-size:clamp(.82rem,3.6vw,1rem)!important;letter-spacing:.08em!important}}
