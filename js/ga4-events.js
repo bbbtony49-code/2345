@@ -72,7 +72,7 @@
 
   function init() {
     try {
-      if (!isMobile()) { return; }
+      /* 20261221: prefill on desktop too, approved 9 fields */
       var url = buildUrl();
       var links = document.querySelectorAll('a[href*="' + OLD + '"]');
       for (var i = 0; i < links.length; i++) {
