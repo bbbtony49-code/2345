@@ -151,21 +151,40 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
    var fresh=tog.cloneNode(true);fresh.removeAttribute('onclick');tog.parentNode.replaceChild(fresh,tog);tog=fresh;
    var side=document.querySelector('.sidebar-nav,.hm-nav');
    var ov=document.querySelector('.sidebar-overlay,.hm-overlay');
-   var links=[['/','首頁'],['/private-chef.html','主廚到府私廚'],['/services.html','外燴服務項目'],['/chef.html','專業主廚介紹'],['/chef-team.html','大師級師資團隊'],['/portfolio.html','團隊服務實例'],['/menu.html','菜色方案參考'],['/ingredients.html','嚴選食材'],['/areas.html','服務地區'],['/faq.html','Q&A'],['/schedule.html','預約檔期'],['/budget-planning.html','預算規劃'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/seasonal-table.html','季節餐桌'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚'],['/en/','EN / English'],['/contact.html','預約諮詢']];
+   /* 20261221 navgroup: grouped hamburger, same list desktop+mobile */
+   var groups=[
+    ['主廚到府私廚',[['/private-chef.html','主廚到府私廚總覽'],['/private-chef-recommendation-guide.html','私廚外燴推薦指南'],['/private-chef-taipei.html','台北到府私廚'],['/private-chef-newtaipei.html','新北到府私廚'],['/private-chef-taoyuan.html','桃園到府私廚'],['/private-chef-hsinchu.html','新竹到府私廚'],['/private-chef-miaoli.html','苗栗到府私廚'],['/private-chef-yilan.html','宜蘭到府私廚'],['/private-chef-taichung.html','台中到府私廚'],['/private-chef-kaohsiung.html','高雄到府私廚'],['/areas.html','全部服務地區']]],
+    ['外燴服務項目',[['/services.html','外燴服務項目總覽'],['/corporate-catering.html','企業精品外燴'],['/vip-banquet.html','VIP董事長餐宴'],['/family-banquet.html','到府豪宅家宴'],['/buffet-catering-taipei.html','Buffet自助餐外燴'],['/private-yacht-chef.html','私人遊艇私廚'],['/private-jet-catering.html','私人飛機餐'],['/business-aviation-private-chef.html','商務航空私廚']]],
+    ['專業主廚介紹',[['/chef.html','專業主廚介紹'],['/chef-team.html','大師級師資團隊'],['/about.html','關於舒苑'],['/ingredients.html','嚴選食材'],['/seasonal-table.html','季節餐桌']]],
+    ['團隊服務實例',[['/portfolio.html','團隊服務實例・作品圖庫'],['/private-chef-cases.html','全部案例列表'],['/videos.html','餐宴影片'],['/guest-review.html','客人評價'],['/blog/index.html','私廚專欄']]],
+    ['菜色方案參考',[['/menu.html','菜色方案參考'],['/budget-planning.html','預算規劃'],['/schedule.html','預約檔期'],['/kitchen-venue-check.html','廚房場地'],['/corporate-compliance.html','企業合規'],['/faq.html','常見問題 Q&A'],['/contact.html','預約諮詢']]]
+   ];
    if(!side){side=document.createElement('div');side.className='sidebar-nav';document.body.appendChild(side)}
    if(!ov){ov=document.createElement('div');ov.className='sidebar-overlay';document.body.appendChild(ov)}
-   /* 20261215 navsync2 desktop-more-visible: desktop top tabs and mobile hamburger rebuilt from the SAME list */
    side.innerHTML='';
-   links.forEach(function(x){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)});
-   var primary=[0,1,2,3,5,6,9],more=[4,7,8,10,11,12,13,14,15,16,17];
+   var home=document.createElement('a');home.href='/';home.textContent='首頁';home.className='side-home';side.appendChild(home);
+   groups.forEach(function(g){
+     var h=document.createElement('div');h.className='side-group';h.textContent=g[0];side.appendChild(h);
+     g[1].forEach(function(x){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];side.appendChild(a)});
+   });
+   var en=document.createElement('a');en.href='/en/';en.textContent='EN / English';side.appendChild(en);
+   if(!document.getElementById('navgroup-20261221')){
+     var gs=document.createElement('style');gs.id='navgroup-20261221';
+     gs.textContent='.sidebar-nav .side-home{color:#f3d27a!important;font-weight:800!important}.sidebar-nav .side-group{color:#c9a227;font-size:12px;font-weight:800;letter-spacing:.28em;padding:20px 26px 6px;border-bottom:1px solid rgba(212,175,55,.35)}.sidebar-nav a{padding:10px 26px!important;font-size:14.5px!important}#navbar .nav-more-drop{min-width:250px!important;max-height:78vh;overflow-y:auto}#navbar .nav-more-drop .drop-group{color:#c9a227;font-size:11px;font-weight:800;letter-spacing:.28em;padding:14px 18px 4px;border-bottom:1px solid rgba(212,175,55,.3)}';
+     document.head.appendChild(gs);
+   }
+   var primary=[['/','首頁'],['/private-chef.html','主廚到府私廚'],['/services.html','外燴服務項目'],['/chef.html','專業主廚介紹'],['/portfolio.html','團隊服務實例'],['/menu.html','菜色方案參考']];
    var dl=nav.querySelector('.nav-links');
    if(!dl){dl=document.createElement('div');dl.className='nav-links';nav.appendChild(dl)}
    dl.innerHTML='';
-   primary.forEach(function(i){var a=document.createElement('a');a.href=links[i][0];a.textContent=links[i][1];dl.appendChild(a)});
+   primary.forEach(function(x){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];dl.appendChild(a)});
    var wrap=document.createElement('span');wrap.className='nav-more';
-   var btn=document.createElement('button');btn.type='button';btn.className='nav-more-btn';btn.textContent='更多 ▾';btn.setAttribute('aria-expanded','false');
+   var btn=document.createElement('button');btn.type='button';btn.className='nav-more-btn';btn.textContent='全部分頁 ▾';btn.setAttribute('aria-expanded','false');
    var drop=document.createElement('div');drop.className='nav-more-drop';
-   more.forEach(function(i){var a=document.createElement('a');a.href=links[i][0];a.textContent=links[i][1];drop.appendChild(a)});
+   groups.forEach(function(g){
+     var h=document.createElement('div');h.className='drop-group';h.textContent=g[0];drop.appendChild(h);
+     g[1].forEach(function(x){var a=document.createElement('a');a.href=x[0];a.textContent=x[1];drop.appendChild(a)});
+   });
    wrap.appendChild(btn);wrap.appendChild(drop);dl.appendChild(wrap);
    if(!document.getElementById('navsync-20261215')){
      var ns=document.createElement('style');ns.id='navsync-20261215';
