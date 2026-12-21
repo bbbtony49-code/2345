@@ -257,3 +257,9 @@ h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
  body{padding-bottom:0}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* 2026-12-22 H1 two lines mobile */
+.hero-title-line{display:block;white-space:nowrap}
+.hero-title .hero-title-main{font-size:clamp(1.05rem,5.2vw,1.9rem)!important;line-height:1.45!important;letter-spacing:.02em!important}
+.hero-title-sub{font-size:clamp(.95rem,4.6vw,1.45rem)!important;line-height:1.45!important;letter-spacing:.04em!important;color:#ffe9a8!important;margin-top:.15rem}
+@media(max-width:480px){.hero-title .hero-title-main{font-size:1.12rem!important}.hero-title-sub{font-size:1rem!important}}
