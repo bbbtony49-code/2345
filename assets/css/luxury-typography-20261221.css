@@ -89,7 +89,7 @@ img,video{object-fit:contain!important}
 @keyframes luxFadeIn{to{opacity:.35}}
 /* hero 背景緩慢推近（完整呈現不裁主體） */
 .hero{overflow:hidden}
-.hero-bg{position:absolute;inset:0;z-index:0;background:url(/assets/images/taipei-vip-clubhouse-round-table-room.webp) center/contain no-repeat #0a0a0a;transform:scale(1);will-change:transform}
+.hero-bg{position:absolute;inset:0;z-index:0;background:#0a0a0a;transform:scale(1);will-change:transform}
 body.hero-play .hero-bg{animation:luxKenBurns 9s cubic-bezier(.22,1,.36,1) forwards}
 @keyframes luxKenBurns{from{transform:scale(1)}to{transform:scale(1.045)}}
 .hero-content{z-index:3!important}
