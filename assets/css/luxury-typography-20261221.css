@@ -187,3 +187,8 @@ a:hover{color:#fff6d8!important;text-shadow:0 0 12px rgba(243,210,122,.45)}
 .hero-btns a,.hero-btns button{font-size:.92rem!important;padding:.58rem 1.15rem!important;min-height:40px!important;border-radius:3px!important;letter-spacing:.1em!important}
 .hero-review-link{margin-top:.7rem!important;font-size:.92rem!important}
 @media(max-width:640px){.hero-content{padding:6.2rem 1rem 1.5rem!important}.hero-eyebrow{margin-bottom:.7rem!important}.hero-manifesto{margin-bottom:.55rem!important}.hero-title{margin-bottom:.55rem!important}.hero-subtitle{margin-bottom:.85rem!important;white-space:normal!important}.hero-btns a,.hero-btns button{flex:0 1 auto!important;padding:.55rem .95rem!important;min-height:38px!important;font-size:.9rem!important}}
+
+/* 20261221 heroswap2: 舒苑/私廚王子互換, 英文放大藝術字 */
+.hero-eyebrow-en{font-family:'Cormorant Garamond','Playfair Display',serif!important;font-style:italic!important;font-size:clamp(1.15rem,4.6vw,1.7rem)!important;letter-spacing:.34em!important;text-indent:.34em;font-weight:600!important;color:#ffe9a8!important;text-shadow:0 2px 14px rgba(0,0,0,1),0 0 24px rgba(255,210,77,.5)!important;line-height:1.5!important}
+.hero-eyebrow-name{font-family:'LXGW WenKai TC','Noto Serif TC',serif!important;font-size:clamp(1.35rem,5.2vw,2.1rem)!important;letter-spacing:.42em!important;text-indent:.42em;color:#ffe9a8!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,1),0 0 26px rgba(255,210,77,.45)!important;margin-top:.55rem!important}
+.hero-title-brand{font-size:clamp(1.25rem,4.8vw,1.95rem)!important;letter-spacing:.34em!important;text-indent:.34em;white-space:nowrap}
