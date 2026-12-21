@@ -161,3 +161,15 @@ a:hover{color:#fff6d8!important;text-shadow:0 0 12px rgba(243,210,122,.45)}
 .hero-btns a,.hero-btns button{font-size:1.12rem!important;font-weight:800!important;letter-spacing:.06em!important;padding:1.05rem 1.6rem!important;min-height:58px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 .hero-review-link{font-size:1.08rem!important;font-weight:700!important;letter-spacing:.05em!important;margin-top:1.1rem!important;display:inline-block!important}
 @media(max-width:640px){.hero-trust{font-size:1.02rem!important;gap:.5rem 1rem!important;max-width:94vw!important}.hero-btns{gap:.7rem!important;width:100%!important}.hero-btns a,.hero-btns button{font-size:1.08rem!important;padding:1rem .8rem!important;min-height:56px!important;flex:1 1 42%!important}.hero-review-link{font-size:1.05rem!important}}
+
+/*20261221 hero重新設計:按鈕縮小精緻/字體明亮清楚/品牌藝術字*/
+.hero-content{text-shadow:0 2px 14px rgba(0,0,0,.95),0 0 34px rgba(0,0,0,.75)}
+.hero-eyebrow-en{color:#ffe9a8!important;font-weight:600}
+.hero-eyebrow-name,.hero-manifesto,.hero-subtitle{color:#fff!important;font-weight:600}
+.hero-title-main{color:#fff!important;text-shadow:0 3px 18px rgba(0,0,0,1),0 0 40px rgba(0,0,0,.8)!important}
+.hero-title-brand{font-family:'LXGW WenKai TC','Noto Serif TC',serif!important;font-size:clamp(1.7rem,6vw,2.6rem)!important;letter-spacing:.38em!important;text-indent:.38em;color:#ffe9a8!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,1),0 0 26px rgba(255,210,77,.45)!important}
+.hero-trust{font-size:.98rem!important;font-weight:700!important;color:#fff6d8!important;text-shadow:0 2px 10px rgba(0,0,0,1)!important;background:rgba(0,0,0,.38);border:1px solid rgba(243,210,122,.35);border-radius:999px;padding:.45rem 1rem!important;backdrop-filter:blur(3px)}
+.hero-btns{gap:.65rem!important;margin-top:1rem!important}
+.hero-btns a,.hero-btns button{font-size:.98rem!important;font-weight:700!important;letter-spacing:.08em!important;padding:.68rem 1.35rem!important;min-height:44px!important;border-radius:4px!important;box-shadow:0 6px 22px rgba(0,0,0,.55)!important}
+.hero-review-link{font-size:.98rem!important;color:#ffe9a8!important;text-shadow:0 2px 10px rgba(0,0,0,1)!important;margin-top:.85rem!important}
+@media(max-width:640px){.hero-btns a,.hero-btns button{font-size:.95rem!important;padding:.62rem .7rem!important;min-height:42px!important;flex:1 1 40%!important}.hero-trust{font-size:.92rem!important}}
