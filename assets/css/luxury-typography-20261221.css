@@ -192,3 +192,22 @@ a:hover{color:#fff6d8!important;text-shadow:0 0 12px rgba(243,210,122,.45)}
 .hero-eyebrow-en{font-family:'Cormorant Garamond','Playfair Display',serif!important;font-style:italic!important;font-size:clamp(1.15rem,4.6vw,1.7rem)!important;letter-spacing:.34em!important;text-indent:.34em;font-weight:600!important;color:#ffe9a8!important;text-shadow:0 2px 14px rgba(0,0,0,1),0 0 24px rgba(255,210,77,.5)!important;line-height:1.5!important}
 .hero-eyebrow-name{font-family:'LXGW WenKai TC','Noto Serif TC',serif!important;font-size:clamp(1.35rem,5.2vw,2.1rem)!important;letter-spacing:.42em!important;text-indent:.42em;color:#ffe9a8!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,1),0 0 26px rgba(255,210,77,.45)!important;margin-top:.55rem!important}
 .hero-title-brand{font-size:clamp(1.25rem,4.8vw,1.95rem)!important;letter-spacing:.34em!important;text-indent:.34em;white-space:nowrap}
+
+/* 20261221 hero compact: 收斂高度/減少黑留白/內容緊湊/浮動鈕避讓 */
+.hero{height:auto!important;min-height:0!important;max-height:none!important;align-items:flex-start!important;background-size:cover!important;background-position:center 58%!important}
+.hero-content{padding:6.4rem 1.25rem 2.4rem!important}
+.hero-eyebrow{margin-bottom:.65rem!important}
+.hero-manifesto{margin-bottom:.5rem!important}
+.hero-title{margin-bottom:.5rem!important}
+.hero-subtitle{margin-bottom:.8rem!important}
+.hero-review-link{margin-top:.65rem!important}
+.hero-intro-wrap{padding-top:1.6rem!important;padding-bottom:.6rem!important}
+section{scroll-margin-top:76px}
+@media(max-width:640px){
+ .hero-content{padding:5.6rem 1rem 2rem!important}
+ .hero{background-position:center 62%!important}
+ .hero-intro-wrap{padding:1.3rem 4.6rem .5rem 1rem!important}
+ .hero-intro{text-align:left!important;line-height:1.95!important}
+}
+/* floating CTA: smaller, edge, translucent so text remains readable */
+.floating-contact,.float-contact,.quick-contact,.fixed-cta,.floating-cta{transform:scale(.82)!important;transform-origin:bottom right!important;opacity:.94}
