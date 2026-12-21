@@ -173,3 +173,17 @@ a:hover{color:#fff6d8!important;text-shadow:0 0 12px rgba(243,210,122,.45)}
 .hero-btns a,.hero-btns button{font-size:.98rem!important;font-weight:700!important;letter-spacing:.08em!important;padding:.68rem 1.35rem!important;min-height:44px!important;border-radius:4px!important;box-shadow:0 6px 22px rgba(0,0,0,.55)!important}
 .hero-review-link{font-size:.98rem!important;color:#ffe9a8!important;text-shadow:0 2px 10px rgba(0,0,0,1)!important;margin-top:.85rem!important}
 @media(max-width:640px){.hero-btns a,.hero-btns button{font-size:.95rem!important;padding:.62rem .7rem!important;min-height:42px!important;flex:1 1 40%!important}.hero-trust{font-size:.92rem!important}}
+
+/*20261221 hero上移重新設計:內容移至上方留白/層級藝術/按鈕精緻/圓桌完整露出*/
+.hero{align-items:flex-start!important;justify-content:center!important;min-height:100dvh!important;background-position:center 62%!important}
+.hero-content{padding:7.5rem 1.25rem 2rem!important;margin:0 auto!important;max-width:920px!important;text-align:center!important}
+.hero-eyebrow{margin:0 0 .9rem!important}
+.hero-manifesto{margin:0 auto .7rem!important;font-size:clamp(1.35rem,5.6vw,2.4rem)!important}
+.hero-title{margin:0 auto .7rem!important}
+.hero-title-main{font-size:clamp(1.45rem,6.2vw,3rem)!important}
+.hero-title-brand{margin-top:.45rem!important;font-size:clamp(1.5rem,5.4vw,2.3rem)!important;letter-spacing:.42em!important;text-indent:.42em}
+.hero-subtitle{margin:0 auto 1rem!important;font-size:clamp(.9rem,3.5vw,1.15rem)!important}
+.hero-btns{margin-top:.4rem!important;gap:.6rem!important}
+.hero-btns a,.hero-btns button{font-size:.92rem!important;padding:.58rem 1.15rem!important;min-height:40px!important;border-radius:3px!important;letter-spacing:.1em!important}
+.hero-review-link{margin-top:.7rem!important;font-size:.92rem!important}
+@media(max-width:640px){.hero-content{padding:6.2rem 1rem 1.5rem!important}.hero-eyebrow{margin-bottom:.7rem!important}.hero-manifesto{margin-bottom:.55rem!important}.hero-title{margin-bottom:.55rem!important}.hero-subtitle{margin-bottom:.85rem!important;white-space:normal!important}.hero-btns a,.hero-btns button{flex:0 1 auto!important;padding:.55rem .95rem!important;min-height:38px!important;font-size:.9rem!important}}
