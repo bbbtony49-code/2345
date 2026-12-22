@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>https://shuyuan-chef.com/</loc>
-<lastmod>2026-11-26</lastmod>
-<priority>1.0</priority>
-</url>
-<url>
 <loc>https://shuyuan-chef.com/areas.html</loc>
 <lastmod>2026-11-23</lastmod>
 <priority>0.5</priority>
@@ -698,16 +693,6 @@
 <url>
 <loc>https://shuyuan-chef.com/private-chef-process.html</loc>
 <lastmod>2026-11-26</lastmod>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://shuyuan-chef.com/private-chef-taichung.html</loc>
-<lastmod>2026-11-23</lastmod>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://shuyuan-chef.com/private-chef-taipei.html</loc>
-<lastmod>2026-11-23</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -1626,7 +1611,6 @@
 <url><loc>https://shuyuan-chef.com/baby-zhuazhou-catering.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://shuyuan-chef.com/proposal-private-chef.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://shuyuan-chef.com/chinese-official-cuisine-private-chef.html</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://shuyuan-chef.com/private-chef-recommendation-guide.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://shuyuan-chef.com/en/private-chef.html</loc></url>
 <url><loc>https://shuyuan-chef.com/en/private-chef-recommendation-guide.html</loc></url>
 <url><loc>https://shuyuan-chef.com/en/services.html</loc></url>
@@ -1636,4 +1620,20 @@
 <url><loc>https://shuyuan-chef.com/en/schedule.html</loc></url>
 <url><loc>https://shuyuan-chef.com/en/budget-planning.html</loc></url>
 <url><loc>https://shuyuan-chef.com/en/contact.html</loc></url>
+<url>
+<loc>https://shuyuan-chef.com/</loc>
+<lastmod>2026-12-22</lastmod>
+<priority>1.0</priority>
+</url>
+<url>
+<loc>https://shuyuan-chef.com/private-chef-taipei.html</loc>
+<lastmod>2026-12-22</lastmod>
+<priority>0.8</priority>
+</url>
+<url><loc>https://shuyuan-chef.com/private-chef-recommendation-guide.html</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+<url>
+<loc>https://shuyuan-chef.com/private-chef-taichung.html</loc>
+<lastmod>2026-12-22</lastmod>
+<priority>0.8</priority>
+</url>
 </urlset>

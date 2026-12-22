@@ -263,3 +263,21 @@ h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
 .hero-title .hero-title-main{font-size:clamp(1.05rem,5.2vw,1.9rem)!important;line-height:1.45!important;letter-spacing:.02em!important}
 .hero-title-sub{font-size:clamp(.95rem,4.6vw,1.45rem)!important;line-height:1.45!important;letter-spacing:.04em!important;color:#ffe9a8!important;margin-top:.15rem}
 @media(max-width:480px){.hero-title .hero-title-main{font-size:1.12rem!important}.hero-title-sub{font-size:1rem!important}}
+
+/* 2026-12-22 P1 mobile390 acceptance safeguards */
+@media(max-width:480px){
+ #navbar .logo img,.logo img{width:40px!important;height:40px!important;object-fit:contain!important;flex:0 0 auto}
+ #navbar .nav-toggle,#navbar .hm-btn{width:48px!important;height:48px!important;min-width:48px!important;flex:0 0 auto}
+ .hero-content{max-width:100vw!important;overflow:hidden}
+ .hero-title{max-width:calc(100vw - 32px)!important}
+ .hero-title-line{max-width:100%!important}
+ .hero-title .hero-title-main{font-size:clamp(.98rem,4.9vw,1.12rem)!important;letter-spacing:0!important}
+ .hero-title-sub{font-size:clamp(.88rem,4.3vw,1rem)!important;letter-spacing:.01em!important}
+ .hero-eyebrow-name{letter-spacing:.24em!important;text-indent:.24em}
+ .case-image{position:relative!important}
+ .case-tag{max-width:calc(100% - 7.5rem)!important;white-space:normal!important}
+ .case-date{max-width:6.5rem!important}
+ .rail{touch-action:pan-x pan-y!important;-webkit-overflow-scrolling:touch}
+ strong,b{color:#ffe9a8!important}
+}
+@media(prefers-reduced-motion:reduce){.rail{scroll-behavior:auto!important}}
