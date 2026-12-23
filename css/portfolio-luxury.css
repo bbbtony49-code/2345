@@ -58,7 +58,7 @@ body.portfolio-page .cta-buttons .btn-solid{background:#ffd24d;color:#111}
 }
 /* 作品總覽手機單欄 2026-12-23：消除雙欄不等高黑留白，照片原比例完整呈現 */
 @media(max-width:768px){
- body.portfolio-overview .grid-4,body.portfolio-overview .grid-3,body.portfolio-overview .gallery-grid,body.portfolio-overview .video-grid{grid-template-columns:minmax(0,1fr)!important;gap:18px!important;padding-left:16px!important;padding-right:16px!important}
+ html body.portfolio-overview .grid-4,html body.portfolio-overview .grid-3,html body.portfolio-overview .gallery-grid,html body.portfolio-overview .video-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:18px!important;padding-left:16px!important;padding-right:16px!important}
  body.portfolio-overview .media-card,body.portfolio-overview .grid-4 .card{height:auto;min-height:0}
  body.portfolio-overview .media-card-image{aspect-ratio:auto!important;height:auto!important;min-height:0!important;background:transparent!important}
  body.portfolio-overview .media-card-image img{width:100%!important;height:auto!important;object-fit:contain!important}
@@ -67,3 +67,5 @@ body.portfolio-page .cta-buttons .btn-solid{background:#ffd24d;color:#111}
  body.portfolio-overview .gallery-caption{position:static;padding:12px 4px 2px;background:transparent}
  body.portfolio-overview .gallery-caption p{font-size:.9rem}
 }
+
+@media(max-width:768px){html body.portfolio-overview .grid-4>*,html body.portfolio-overview .grid-3>*,html body.portfolio-overview .gallery-grid>*,html body.portfolio-overview .video-grid>*{width:100%!important;max-width:100%!important;min-width:0!important}}
