@@ -205,4 +205,50 @@ main{box-sizing:border-box!important}
 .wd{display:flex!important;align-items:center!important;justify-content:center!important;letter-spacing:.04em!important;text-indent:.04em!important}
 .day{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important}
 .day .num,.day .st{display:block!important;margin-left:auto!important;margin-right:auto!important;text-align:center!important;transform:none!important}
-</style><script src="/js/main.js?v=20261221navslim"></script></body></html>
+</style><script src="/js/main.js?v=20261221navslim"></script><style id="cal-holiday-v1">
+/* 右邊空格修復：移除舊避讓浮動按鈕的 padding-right:46px，月曆填滿外框 */
+.month .cal,.cal{padding-right:0!important;padding-left:0!important;box-sizing:border-box!important;width:100%!important;grid-template-columns:repeat(7,minmax(0,1fr))!important}
+.day .hol{display:block;font-size:10px;line-height:1.25;font-weight:800;letter-spacing:0;white-space:nowrap;color:#ff9d9d;margin:1px 0}
+.day .hol.fest{color:#ffd24d}
+.day.holiday{box-shadow:inset 0 0 0 1px rgba(255,107,116,.55)}
+.cal-legend .lg-hol{background:rgba(255,107,116,.10)!important;color:#ffb3b3!important;border:1px solid rgba(255,107,116,.65)!important}
+.lg-hol i{background:#ff6b74!important;box-shadow:none!important}
+@media(max-width:640px){.day .hol{font-size:9px}.day,.blank{min-height:70px!important}}
+</style>
+<script id="cal-holiday-v1-js">
+(function(){
+var HOLIDAYS={
+"2026-12-22":{n:"冬至",f:1},
+"2026-12-24":{n:"平安夜",f:1},
+"2026-12-25":{n:"行憲・聖誕",f:0},
+"2026-12-31":{n:"跨年夜",f:1},
+"2027-01-01":{n:"元旦",f:0},
+"2027-02-05":{n:"除夕",f:0},
+"2027-02-06":{n:"春節初一",f:0},
+"2027-02-07":{n:"春節初二",f:0},
+"2027-02-08":{n:"春節初三",f:0},
+"2027-02-28":{n:"和平紀念日",f:0},
+"2027-04-04":{n:"兒童節",f:0},
+"2027-04-05":{n:"清明節",f:0},
+"2027-05-01":{n:"勞動節",f:0},
+"2027-10-10":{n:"國慶日",f:0},
+"2027-10-25":{n:"光復節",f:0},
+"2027-12-25":{n:"行憲紀念日",f:0}
+};
+document.querySelectorAll('.month').forEach(function(sec){
+ var m=(sec.id||'').match(/m(\d{4})-(\d{2})/); if(!m)return;
+ sec.querySelectorAll('.day').forEach(function(cell){
+  var date=cell.getAttribute('data-date');
+  if(!date){var num=cell.querySelector('.num'); if(!num)return; var d=parseInt(num.textContent,10); if(!d)return; date=m[1]+'-'+m[2]+'-'+(d<10?'0':'')+d;}
+  var h=HOLIDAYS[date]; if(!h||cell.querySelector('.hol'))return;
+  var s=document.createElement('span'); s.className='hol'+(h.f?' fest':''); s.textContent=h.n;
+  var st=cell.querySelector('.st'); if(st)cell.insertBefore(s,st); else cell.appendChild(s);
+  if(!h.f)cell.classList.add('holiday');
+  var label=cell.getAttribute('aria-label'); if(label&&label.indexOf(h.n)<0)cell.setAttribute('aria-label',label+' '+h.n);
+ });
+});
+var legend=document.querySelector('.cal-legend');
+if(legend&&!legend.querySelector('.lg-hol')){var sp=document.createElement('span');sp.className='lg-hol';sp.innerHTML='<i></i>國定假日／節日';legend.appendChild(sp);}
+})();
+</script>
+</body></html>
