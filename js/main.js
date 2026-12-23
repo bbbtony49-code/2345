@@ -88,17 +88,10 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
     document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]').forEach(function(a){
       if(a.dataset.linePrefill==='20261217addr')return;
       a.dataset.linePrefill='20261217addr';
-      var hadOnclick=a.hasAttribute('onclick');
-      if(hadOnclick)a.removeAttribute('onclick');
+      /* 20261223: 只改 href 到官方 @599cjpvr 預填；不攔截點擊、不重複送 Ads 轉換，
+         追蹤由 ga4-events.js capture 統一處理，target=_blank 也照常生效。 */
+      a.removeAttribute('onclick');
       a.href=url;
-      if(hadOnclick){
-        a.addEventListener('click',function(e){
-          if(typeof window.gtag_report_conversion_line==='function'){
-            e.preventDefault();
-            window.gtag_report_conversion_line(url);
-          }
-        });
-      }
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
@@ -231,6 +224,7 @@ window.addEventListener("scroll",()=>{const e=document.querySelector("nav");e&&(
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
  setTimeout(apply,400);setTimeout(apply,1400);
+ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('lin.ee')<0&&h.indexOf('line.me')<0)return;var msg=['Hello, I would like to inquire about private chef / catering (source: English site)','Name:','Phone (WhatsApp):','Date:','Time (Lunch 12:00 / Dinner 18:00):','Guests:','Event format:','Budget:','Dietary restrictions:','Address:'].join('\n');a.href='https://line.me/R/oaMessage/@599cjpvr/?'+encodeURIComponent(msg);a.removeAttribute('onclick');},true);
 })();
 
 /* 20261221 LINE prefill 9-field final override (executive decision):

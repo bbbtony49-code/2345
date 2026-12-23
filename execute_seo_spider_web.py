@@ -69,7 +69,7 @@ UNIFIED_FOOTER = '''<footer>
             <h4>聯絡資訊</h4>
             <ul>
                 <li><a href="tel:0911247783">📞 0911-247-783</a></li>
-                <li><a href="https://line.me/ti/p/RTufr7jL8G" target="_blank">💬 LINE 預約</a></li>
+                <li><a href="https://lin.ee/Tns33CH" target="_blank">💬 LINE 預約</a></li>
                 <li><a href="contact.html">📧 信件聯繫</a></li>
             </ul>
         </div>
@@ -81,7 +81,7 @@ UNIFIED_FOOTER = '''<footer>
 
 <div class="floating-cta">
     <a href="tel:0911247783" class="floating-btn">📞</a>
-    <a href="https://line.me/ti/p/RTufr7jL8G" class="floating-btn">💬</a>
+    <a href="https://lin.ee/Tns33CH" class="floating-btn">💬</a>
 </div>'''
 
 def update_html_file(filepath):

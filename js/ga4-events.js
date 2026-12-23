@@ -191,16 +191,17 @@
 
   function init() {
     try {
-      /* 20261221: prefill on desktop too, approved 9 fields */
+      /* 20261223: 官方帳號 @599cjpvr 9 欄預填 fallback。
+         英文頁由 main.js 英文預填處理；已是正確 oaMessage 的不動。
+         只改 href，不設 onclick，避免重複 Ads 轉換與蓋掉 target=_blank。 */
+      if (location.pathname.indexOf('/en/') === 0) { return; }
       var url = buildUrl();
-      var links = document.querySelectorAll('a[href*="' + OLD + '"]');
+      var links = document.querySelectorAll('a[href*="lin.ee"],a[href*="line.me"]');
       for (var i = 0; i < links.length; i++) {
+        var h = links[i].getAttribute('href') || '';
+        if (h.indexOf('oaMessage/' + OA_ID) > -1) { continue; }
         links[i].setAttribute('href', url);
-        links[i].onclick = function () {
-          return (typeof window.gtag_report_conversion_line === 'function')
-            ? window.gtag_report_conversion_line(url)
-            : true;
-        };
+        links[i].removeAttribute('onclick');
       }
     } catch (e) { /* 失敗就維持原本的連結 */ }
   }

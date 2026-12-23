@@ -41,8 +41,8 @@ foreach ($file in $files) {
 
     # LINE 按鈕
     $text = $text.Replace(
-        'href="https://line.me/ti/p/RTufr7jL8G"',
-        'href="https://line.me/ti/p/RTufr7jL8G" onclick="return gtag_report_conversion(''https://line.me/ti/p/RTufr7jL8G'');"'
+        'href="https://lin.ee/Tns33CH"',
+        'href="https://lin.ee/Tns33CH" onclick="return gtag_report_conversion(''https://lin.ee/Tns33CH'');"'
     )
 
     Set-Content $file.FullName -Value $text -Encoding UTF8
