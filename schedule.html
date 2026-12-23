@@ -220,14 +220,14 @@ main{box-sizing:border-box!important}
 var HOLIDAYS={
 "2026-12-22":{n:"冬至",f:1},
 "2026-12-24":{n:"平安夜",f:1},
-"2026-12-25":{n:"行憲・聖誕",f:0},
+"2026-12-25":{n:"行憲聖誕",f:0},
 "2026-12-31":{n:"跨年夜",f:1},
 "2027-01-01":{n:"元旦",f:0},
 "2027-02-05":{n:"除夕",f:0},
 "2027-02-06":{n:"春節初一",f:0},
 "2027-02-07":{n:"春節初二",f:0},
 "2027-02-08":{n:"春節初三",f:0},
-"2027-02-28":{n:"和平紀念日",f:0},
+"2027-02-28":{n:"和平紀念",f:0},
 "2027-04-04":{n:"兒童節",f:0},
 "2027-04-05":{n:"清明節",f:0},
 "2027-05-01":{n:"勞動節",f:0},
@@ -251,4 +251,21 @@ var legend=document.querySelector('.cal-legend');
 if(legend&&!legend.querySelector('.lg-hol')){var sp=document.createElement('span');sp.className='lg-hol';sp.innerHTML='<i></i>國定假日／節日';legend.appendChild(sp);}
 })();
 </script>
+<style id="cal-occlusion-fix-v2">
+/* 手機浮動按鈕改底部橫列，不再遮月曆週日欄；清除舊46px避讓造成的右邊空格 */
+@media(max-width:900px){
+ .cal,.month .cal{padding-right:0!important;padding-left:0!important;width:100%!important;grid-template-columns:repeat(7,minmax(0,1fr))!important}
+ .card{margin-right:0!important}
+ .floating-cta{left:8px!important;right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;flex-direction:row!important;align-items:stretch!important;gap:8px!important;transform:none!important;opacity:1!important}
+ .floating-cta .floating-btn{flex:1 1 0!important;width:auto!important;height:48px!important;min-height:48px!important;padding:0 6px!important;font-size:15px!important;display:flex!important;align-items:center!important;justify-content:center!important}
+ body{padding-bottom:72px!important}
+ main{padding-bottom:96px!important}
+ #selbar{left:8px!important;right:8px!important;bottom:calc(64px + env(safe-area-inset-bottom))!important}
+}
+@media(max-width:640px){
+ .day,.blank{min-height:76px!important}
+ .day .st{font-size:9.5px!important;padding:1px 2px!important;max-width:calc(100% - 2px)!important;white-space:nowrap!important;letter-spacing:0!important}
+ .day .hol{font-size:9px!important;max-width:100%!important;white-space:nowrap!important}
+}
+</style>
 </body></html>
