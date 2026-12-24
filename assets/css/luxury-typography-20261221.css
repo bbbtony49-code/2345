@@ -295,3 +295,17 @@ h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
 @media(max-width:640px){
  th,td{font-size:13.5px!important;padding:.5rem .35rem!important}
 }
+
+/* 20261224 P0-3 table stack v2: every table, every column visible on mobile */
+@media(max-width:900px){
+ body table,body .sy-tpe-table table{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;table-layout:auto!important;overflow:visible!important}
+ body table thead{display:none!important}
+ body table tbody,body table tfoot{display:block!important;width:100%!important}
+ body table tr{display:block!important;width:100%!important;max-width:100%!important;margin:0 0 12px!important;border:1px solid rgba(212,175,55,.45)!important;background:#111!important;box-sizing:border-box!important}
+ body table tr:has(>th){display:none!important}
+ body table td{display:block!important;width:auto!important;max-width:100%!important;min-width:0!important;border:0!important;border-bottom:1px solid rgba(212,175,55,.22)!important;padding:10px 12px!important;overflow-wrap:anywhere!important;word-break:break-word!important;box-sizing:border-box!important}
+ body table td:last-child{border-bottom:0!important}
+ body table td[data-label]:before{content:attr(data-label);display:block;color:#ffe9a8;font-weight:800;font-size:13px;margin-bottom:3px}
+ body .sy-tpe-table{overflow:visible!important;max-width:100%!important}
+ .floating-cta .floating-btn{font-size:15px!important;font-weight:800!important}
+}
