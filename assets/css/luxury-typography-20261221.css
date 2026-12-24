@@ -309,3 +309,17 @@ h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
  body .sy-tpe-table{overflow:visible!important;max-width:100%!important}
  .floating-cta .floating-btn{font-size:15px!important;font-weight:800!important}
 }
+
+/* 20261224 P0-3 table stack v3: full-width stacked tables, opaque floating buttons */
+@media(max-width:900px){
+ html body table,html body .sy-tpe-table table,html body .sy-rankone table{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important;table-layout:auto!important;overflow:visible!important}
+ html body table thead{display:none!important}
+ html body table tbody,html body table tfoot{display:block!important;width:100%!important;box-sizing:border-box!important}
+ html body table tr{display:block!important;width:100%!important;max-width:none!important;margin:0 0 12px!important;box-sizing:border-box!important}
+ html body table tr:has(>th){display:none!important}
+ html body table td{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+ html body .sy-tpe-table,html body .sy-tpe-catering,html body .sy-rankone{width:100%!important;max-width:none!important;box-sizing:border-box!important;overflow:visible!important}
+ html body .floating-cta,html body .floating-contact,html body .float-contact,html body .quick-contact,html body .fixed-cta{opacity:1!important;background:#0b0b0b!important;backdrop-filter:none!important}
+ html body .floating-cta .floating-btn,html body .floating-cta a.floating-btn{opacity:1!important;background:#d4af37!important;background-image:none!important;color:#111!important;backdrop-filter:none!important;text-shadow:none!important}
+ html body .floating-cta .schedule-btn{opacity:1!important;background:#111!important;background-image:none!important;color:#ffe9a8!important}
+}
