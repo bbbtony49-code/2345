@@ -281,3 +281,17 @@ h2,.section-title{margin-top:0!important;margin-bottom:.8rem!important}
  strong,b{color:#ffe9a8!important}
 }
 @media(prefers-reduced-motion:reduce){.rail{scroll-behavior:auto!important}}
+
+/* 20261224 P0-3 手機轉換修復：浮動鈕底部橫列不遮內文、hero填滿、表格不橫捲 */
+@media(max-width:900px){
+ body{padding-bottom:76px!important}
+ .floating-cta,.floating-contact,.float-contact,.quick-contact,.fixed-cta{position:fixed!important;left:8px!important;right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;flex-direction:row!important;align-items:stretch!important;gap:8px!important;transform:none!important;opacity:1!important;z-index:999!important}
+ .floating-cta .floating-btn,.floating-cta a{flex:1 1 0!important;width:auto!important;min-width:0!important;height:48px!important;min-height:48px!important;padding:0 6px!important;font-size:15px!important;display:flex!important;align-items:center!important;justify-content:center!important;border-radius:3px!important;white-space:nowrap!important}
+ .page-hero{min-height:0!important}
+ .page-hero-bg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+ table{width:100%!important;table-layout:fixed!important}
+ th,td{padding:.55rem .45rem!important;font-size:14px!important;line-height:1.55!important;overflow-wrap:anywhere!important;word-break:break-word!important;min-width:0!important}
+}
+@media(max-width:640px){
+ th,td{font-size:13.5px!important;padding:.5rem .35rem!important}
+}
