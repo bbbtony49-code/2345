@@ -294,4 +294,4 @@ function build(y,m){var sec=document.createElement("section");sec.className="mon
 var secs=[].slice.call(document.querySelectorAll(".month"));var anchor=secs[secs.length-1];
 secs.forEach(function(sec){var m=(sec.id||"").match(/m(\d{4})-(\d{2})/);if(m&&(parseInt(m[1])*12+parseInt(m[2])-1)<cur)sec.style.display="none"});
 for(var off=0;off<2;off++){var t=cur+off;var y=Math.floor(t/12),m=t%12+1;if(!document.getElementById("m"+key(y,m))&&anchor){var ns=build(y,m);anchor.parentNode.insertBefore(ns,anchor.nextSibling);anchor=ns;var nav=document.querySelector(".mnavs");if(nav){var a=document.createElement("a");a.className="mnav";a.href="#m"+key(y,m);a.textContent=y+" 年 "+m+" 月";nav.appendChild(a)}}}
-})();</script></body></html>
+})();</script><script src="/js/ga4-events.js" defer></script></body></html>
